@@ -193,14 +193,21 @@
       "title": "엉망진창 장식장 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 27,
+      "date": "2026-12-01",
+      "title": "사라진 크루아상 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
     "months": {
       "2026-11": {
-        "calls": 68,
-        "input_tokens": 27850,
-        "output_tokens": 25010
+        "calls": 74,
+        "input_tokens": 30665,
+        "output_tokens": 27138
       }
     }
   }
