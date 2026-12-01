@@ -1,0 +1,70 @@
+{
+  "no": 28,
+  "date": "2026-12-02",
+  "title": "깨진 캣닢 화분 사건",
+  "intro": "오후 2시, 도서관 창가에 놓여 있던 초록색 캣닢 화분이 바닥에 떨어져 산산조각 났다. 범인은 과연 누구일까?",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "치즈",
+      "fur": "주황",
+      "desc": "낮잠을 좋아하는 의자 지킴이"
+    },
+    {
+      "id": "B",
+      "name": "나비",
+      "fur": "흰색",
+      "desc": "결벽증이 있는 깔끔이"
+    },
+    {
+      "id": "C",
+      "name": "호두",
+      "fur": "고등어",
+      "desc": "장난기 넘치는 호기심 대장"
+    },
+    {
+      "id": "D",
+      "name": "밤이",
+      "fur": "검정",
+      "desc": "다리가 짧아 슬픈 아기 고양이"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "도서관 일지",
+      "text": "\"나비의 자리 주변에 흙먼지가 떨어져 있어서 나비가 의심스럽기도 하다냥.\""
+    },
+    {
+      "id": "c2",
+      "label": "키 재어보기",
+      "text": "\"밤이는 키가 15센티미터라서 50센티미터 높이의 창가 화분에 닿을 수 없다냥.\""
+    },
+    {
+      "id": "c3",
+      "label": "바닥의 흙 자국",
+      "text": "\"깨진 화분 주변에 호두의 발자국과 캣닢 잎사귀가 가득 떨어져 있다냥!\""
+    },
+    {
+      "id": "c4",
+      "label": "창가 밖 증언",
+      "text": "\"비둘기가 말하길, 호두가 화분 옆에서 점프하다가 실수로 쳤다고 한다냥.\""
+    },
+    {
+      "id": "c5",
+      "label": "발바닥 검사",
+      "text": "\"나비의 발바닥에는 화분의 흙이 전혀 묻지 않고 뽀송뽀송하다냥.\""
+    },
+    {
+      "id": "c6",
+      "label": "비둘기 깃털",
+      "text": "\"창틀에 남은 젖은 깃털을 보니 나비 주변의 흙먼지는 그냥 빗물 자국이었다냥.\""
+    },
+    {
+      "id": "c7",
+      "label": "CCTV 확인",
+      "text": "\"오후 1시부터 3시까지, 치즈는 2층 카페 테라스에 계속 있었어냥.\""
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbhMeD1NHBxsTGRw7AENXEggUwa2OwaWrR0uNysuc4o8S27GywbK6x4CyS4Dl+IPb3Q3ekrnauLXeqawSgdzZm8/7ScG5lN6+tdykpdu5z4Di1UlVRQ9BX15DWVhdQxIISYfY6ITR4ca4pBJ1bmVkxpGuS4f0/IPRxcaCpN6rmduCrRDezfaK2u2c+bXYg5IaDdqwtduL74Dr5Eic2bHZgKbdppTesIQSgdLJm+nghLiq25uGARHZnZTe9t+K+vxXhK+W2oK2Dd2svNyn70uM6fyc36nep6IWxrqNwZeyS4f0+oTi7Q3ZnIbcnpHfuJnZ4OOK+8xZScawqNmPqdqXkRDe9vON+8Sb44nZr4/cn70Sxpe+gPjBUIXq8MaajN6Rrdq4uRDZ0vyK3NRXhbOi2oebwa2OxpGuS4DR7YXv6cGVodm9pdq5iR4SgdnRnMjihY2z3K6KxpCuDd2r/4DX9EibypHZg7LasKkSxoCuh/Xxmt3ag56OENmPqdqjtdqK20uN1vWb/5XerYYWwKmKxqGigM7dUIPF/cGviN6qkdqTsRDY2+uK1sSa65jZu7rdppUcD00="
+}

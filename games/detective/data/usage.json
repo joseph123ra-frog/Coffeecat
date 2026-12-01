@@ -200,6 +200,13 @@
       "title": "사라진 크루아상 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 28,
+      "date": "2026-12-02",
+      "title": "깨진 캣닢 화분 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -208,6 +215,11 @@
         "calls": 74,
         "input_tokens": 30665,
         "output_tokens": 27138
+      },
+      "2026-12": {
+        "calls": 3,
+        "input_tokens": 1348,
+        "output_tokens": 1174
       }
     }
   }
