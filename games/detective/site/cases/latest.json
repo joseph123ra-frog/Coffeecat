@@ -1,70 +1,70 @@
 {
-  "no": 27,
-  "date": "2026-12-01",
-  "title": "사라진 크루아상 사건",
-  "intro": "오늘 아침, 빵집 진열대에 놓여 있던 금쪽같은 크루아상 1개가 사라졌다냥! 냄새를 맡고 모인 4마리의 용의자 중 범인은 누구일까?",
+  "no": 28,
+  "date": "2026-12-02",
+  "title": "깨진 캣닢 화분 사건",
+  "intro": "오후 2시, 도서관 창가에 놓여 있던 초록색 캣닢 화분이 바닥에 떨어져 산산조각 났다. 범인은 과연 누구일까?",
   "suspects": [
     {
       "id": "A",
       "name": "치즈",
       "fur": "주황",
-      "desc": "낮잠을 좋아하는 뚱뚱보 고양이"
+      "desc": "낮잠을 좋아하는 의자 지킴이"
     },
     {
       "id": "B",
-      "name": "모오",
-      "fur": "턱시도",
-      "desc": "점프력이 부족한 신사 고양이"
+      "name": "나비",
+      "fur": "흰색",
+      "desc": "결벽증이 있는 깔끔이"
     },
     {
       "id": "C",
-      "name": "코코",
-      "fur": "갈색",
-      "desc": "날렵하고 빵을 좋아하는 고양이"
+      "name": "호두",
+      "fur": "고등어",
+      "desc": "장난기 넘치는 호기심 대장"
     },
     {
       "id": "D",
-      "name": "호두",
-      "fur": "회색",
-      "desc": "발을 다쳐 깁스 중인 고양이"
+      "name": "밤이",
+      "fur": "검정",
+      "desc": "다리가 짧아 슬픈 아기 고양이"
     }
   ],
   "clues": [
     {
       "id": "c1",
-      "label": "영수증 확인",
-      "text": "호두는 오전 8시부터 10시까지 병원 진료실 의자에 앉아 절대 움직이지 않았다냥."
+      "label": "도서관 일지",
+      "text": "\"나비의 자리 주변에 흙먼지가 떨어져 있어서 나비가 의심스럽기도 하다냥.\""
     },
     {
       "id": "c2",
-      "label": "발자국 조사",
-      "text": "진열대 주변에서 갈색 털과 작은 발자국이 발견되었다냥. 코코가 의심스러워 보인다냥."
+      "label": "키 재어보기",
+      "text": "\"밤이는 키가 15센티미터라서 50센티미터 높이의 창가 화분에 닿을 수 없다냥.\""
     },
     {
       "id": "c3",
-      "label": "쓰레기통",
-      "text": "쓰레기통에서 턱시도 무늬의 털이 나와서 모오가 범인처럼 보이지만, 착각일 수도 있다냥."
+      "label": "바닥의 흙 자국",
+      "text": "\"깨진 화분 주변에 호두의 발자국과 캣닢 잎사귀가 가득 떨어져 있다냥!\""
     },
     {
       "id": "c4",
-      "label": "주변 수색",
-      "text": "치즈의 자리 주변에는 빵 가루가 전혀 없었다냥. 알리바이가 확실하다냥."
+      "label": "창가 밖 증언",
+      "text": "\"비둘기가 말하길, 호두가 화분 옆에서 점프하다가 실수로 쳤다고 한다냥.\""
     },
     {
       "id": "c5",
-      "label": "진열대 높이",
-      "text": "크루아상이 사라진 진열대의 높이는 150cm였다냥. 모오는 최대 50cm밖에 뛰지 못한다냥."
+      "label": "발바닥 검사",
+      "text": "\"나비의 발바닥에는 화분의 흙이 전혀 묻지 않고 뽀송뽀송하다냥.\""
     },
     {
       "id": "c6",
-      "label": "CCTV 확인",
-      "text": "오전 9시 정각, 치즈는 빵집에서 10미터 떨어진 창가에서 낮잠을 자고 있었다냥."
+      "label": "비둘기 깃털",
+      "text": "\"창틀에 남은 젖은 깃털을 보니 나비 주변의 흙먼지는 그냥 빗물 자국이었다냥.\""
     },
     {
       "id": "c7",
-      "label": "목격자 증언",
-      "text": "참새가 말하길, 갈색 털을 가진 코코가 크루아상을 물고 도망치는 걸 봤다고 한다냥!"
+      "label": "CCTV 확인",
+      "text": "\"오후 1시부터 3시까지, 치즈는 2층 카페 테라스에 계속 있었어냥.\""
     }
   ],
-  "answer": "EEkCBQQHG0RGEggUbhMeD1NEBxsTGRw7AENXEggUwLCexpOZh/7lnOv2hbCGENmypdqemRDb2MuN9uSa/JnetK4Wx4aKxpe9S4HY7IPOyMCkuNm9idqxiBETR0kSHwQCHURdXhAMD92LtdyX44Dr5Eg0Knlk3Ku2Dd2RkduC60uN+PCb6qTerI7djK0SwaiVh8vlUFGb4rHep6IWHAHZgojc79tBm9jhhbqi3LaqDd2svdqCy0uN7uCb/5kS3JKqwaiKxqCpgdjBXEicw4XeqJbdp6USwZChhv/lm8jShbCGENmArd2TnN2k30tQRVgUBA3ZtqDasIXeuqARgODenM/3ScGnut6jqRHejazd8tOK4PCcwJ0eEN+uldqjvdu7/0uKw/mb8r0S3K+uwa+iwaehS4f/+ITh3Q3epb7di53ZnaTd9t+LwOhXhamD25SLwKSuxruVRUuN49icyaXYiILbq4TesKgRhu/ZnPX3ScClh9iGpdqUgdu7/0uK+8Cb7bHZu5YYDdqCsdyv+4HU3YLE1Q3Zmpvcn5jes6ARh838nP7PhbCGENiGrdqUgd2zz4Dr5Eib1LnejabcnbESwZe1h8z9UIPF/cGviN6rmdq5iRETFg=="
+  "answer": "EEkCBQQHG0RGEggUbhMeD1NHBxsTGRw7AENXEggUwa2OwaWrR0uNysuc4o8S27GywbK6x4CyS4Dl+IPb3Q3ekrnauLXeqawSgdzZm8/7ScG5lN6+tdykpdu5z4Di1UlVRQ9BX15DWVhdQxIISYfY6ITR4ca4pBJ1bmVkxpGuS4f0/IPRxcaCpN6rmduCrRDezfaK2u2c+bXYg5IaDdqwtduL74Dr5Eic2bHZgKbdppTesIQSgdLJm+nghLiq25uGARHZnZTe9t+K+vxXhK+W2oK2Dd2svNyn70uM6fyc36nep6IWxrqNwZeyS4f0+oTi7Q3ZnIbcnpHfuJnZ4OOK+8xZScawqNmPqdqXkRDe9vON+8Sb44nZr4/cn70Sxpe+gPjBUIXq8MaajN6Rrdq4uRDZ0vyK3NRXhbOi2oebwa2OxpGuS4DR7YXv6cGVodm9pdq5iR4SgdnRnMjihY2z3K6KxpCuDd2r/4DX9EibypHZg7LasKkSxoCuh/Xxmt3ag56OENmPqdqjtdqK20uN1vWb/5XerYYWwKmKxqGigM7dUIPF/cGviN6qkdqTsRDY2+uK1sSa65jZu7rdppUcD00="
 }
