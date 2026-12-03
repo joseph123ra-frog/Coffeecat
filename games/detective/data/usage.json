@@ -6,10 +6,10 @@
     }
   },
   "usedBackups": [
-    "003.json",
     "004.json",
     "001.json",
-    "002.json"
+    "002.json",
+    "003.json"
   ],
   "history": [
     {
@@ -214,6 +214,13 @@
       "title": "옮겨진 책갈피 사건",
       "source": "backup",
       "usd": 0
+    },
+    {
+      "no": 30,
+      "date": "2026-12-04",
+      "title": "뒤바뀐 꽃리본 사건",
+      "source": "backup",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -224,9 +231,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 4,
-        "input_tokens": 1348,
-        "output_tokens": 1174
+        "calls": 6,
+        "input_tokens": 1937,
+        "output_tokens": 2205
       }
     }
   }

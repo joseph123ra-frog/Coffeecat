@@ -1,70 +1,70 @@
 {
-  "no": 28,
-  "date": "2026-12-02",
-  "title": "깨진 캣닢 화분 사건",
-  "intro": "오후 2시, 도서관 창가에 놓여 있던 초록색 캣닢 화분이 바닥에 떨어져 산산조각 났다. 범인은 과연 누구일까?",
+  "no": 29,
+  "date": "2026-12-03",
+  "title": "옮겨진 책갈피 사건",
+  "intro": "도서관 창가의 책갈피 5장이 쿠션 아래로 옮겨졌다. 오후 2시에는 책상 위에 있었고, 2시 10분에 자리를 지키던 사서가 발견했다. 그 사이 도서관에 있던 고양이는 네 마리뿐이다.",
   "suspects": [
     {
       "id": "A",
-      "name": "치즈",
-      "fur": "주황",
-      "desc": "낮잠을 좋아하는 의자 지킴이"
+      "name": "나비",
+      "fur": "삼색",
+      "desc": "반짝이는 물건을 모으는 고양이"
     },
     {
       "id": "B",
-      "name": "나비",
-      "fur": "흰색",
-      "desc": "결벽증이 있는 깔끔이"
+      "name": "후추",
+      "fur": "턱시도",
+      "desc": "쿠션을 좋아하는 낮잠 대장"
     },
     {
       "id": "C",
-      "name": "호두",
-      "fur": "고등어",
-      "desc": "장난기 넘치는 호기심 대장"
+      "name": "감자",
+      "fur": "갈색",
+      "desc": "사서와 함께 일하는 고양이"
     },
     {
       "id": "D",
-      "name": "밤이",
-      "fur": "검정",
-      "desc": "다리가 짧아 슬픈 아기 고양이"
+      "name": "은비",
+      "fur": "고등어",
+      "desc": "창가에서 새를 구경하는 고양이"
     }
   ],
   "clues": [
     {
       "id": "c1",
-      "label": "도서관 일지",
-      "text": "\"나비의 자리 주변에 흙먼지가 떨어져 있어서 나비가 의심스럽기도 하다냥.\""
+      "label": "쿠션 뒤지기",
+      "text": "쿠션 아래에서 책갈피 5장과 빈 수집 상자 뚜껑이 나왔다. 뚜껑에는 새로 묻은 금색 종이 가루가 있다."
     },
     {
       "id": "c2",
-      "label": "키 재어보기",
-      "text": "\"밤이는 키가 15센티미터라서 50센티미터 높이의 창가 화분에 닿을 수 없다냥.\""
+      "label": "반납대 기록",
+      "text": "사서는 2시부터 2시 10분까지 감자를 안고 반납대에 있었다. 두 마리가 함께 찍힌 연속 영상에도 감자는 한 번도 내려가지 않는다."
     },
     {
       "id": "c3",
-      "label": "바닥의 흙 자국",
-      "text": "\"깨진 화분 주변에 호두의 발자국과 캣닢 잎사귀가 가득 떨어져 있다냥!\""
+      "label": "나비에게 묻기",
+      "text": "나비가 빈 수집 상자를 꼭 안고 있다. “상자가 비면 허전하다냥. 책갈피가 예뻐서 구경은 했다냥.”"
     },
     {
       "id": "c4",
-      "label": "창가 밖 증언",
-      "text": "\"비둘기가 말하길, 호두가 화분 옆에서 점프하다가 실수로 쳤다고 한다냥.\""
+      "label": "창가 영상",
+      "text": "2시부터 2시 10분까지 찍힌 연속 영상에서 은비는 잠긴 투명 새 구경방 안에 있다. 문은 사서가 2시 11분에 열어 주었다."
     },
     {
       "id": "c5",
-      "label": "발바닥 검사",
-      "text": "\"나비의 발바닥에는 화분의 흙이 전혀 묻지 않고 뽀송뽀송하다냥.\""
+      "label": "인형 확인",
+      "text": "턱시도 인형은 사서가 1시부터 쿠션 옆에 둔 것이다. 인형 주변 종이 조각에도 금색 가루가 묻어 있다."
     },
     {
       "id": "c6",
-      "label": "비둘기 깃털",
-      "text": "\"창틀에 남은 젖은 깃털을 보니 나비 주변의 흙먼지는 그냥 빗물 자국이었다냥.\""
+      "label": "휴게실 확인",
+      "text": "후추는 1시 55분에 잠긴 휴게실에 들어갔다. 사서가 2시 15분에 열어 줄 때까지 방 안 영상에 계속 찍혔다."
     },
     {
       "id": "c7",
-      "label": "CCTV 확인",
-      "text": "\"오후 1시부터 3시까지, 치즈는 2층 카페 테라스에 계속 있었어냥.\""
+      "label": "책상 살펴보기",
+      "text": "책상에서 쿠션까지 책갈피와 같은 금색 종이 조각 3개가 이어진다. 쿠션 옆에는 턱시도 무늬 인형이 놓여 있다."
     }
   ],
-  "answer": "EEkCBQQHG0RGEggUbhMeD1NHBxsTGRw7AENXEggUwa2OwaWrR0uNysuc4o8S27GywbK6x4CyS4Dl+IPb3Q3ekrnauLXeqawSgdzZm8/7ScG5lN6+tdykpdu5z4Di1UlVRQ9BX15DWVhdQxIISYfY6ITR4ca4pBJ1bmVkxpGuS4f0/IPRxcaCpN6rmduCrRDezfaK2u2c+bXYg5IaDdqwtduL74Dr5Eic2bHZgKbdppTesIQSgdLJm+nghLiq25uGARHZnZTe9t+K+vxXhK+W2oK2Dd2svNyn70uM6fyc36nep6IWxrqNwZeyS4f0+oTi7Q3ZnIbcnpHfuJnZ4OOK+8xZScawqNmPqdqXkRDe9vON+8Sb44nZr4/cn70Sxpe+gPjBUIXq8MaajN6Rrdq4uRDZ0vyK3NRXhbOi2oebwa2OxpGuS4DR7YXv6cGVodm9pdq5iR4SgdnRnMjihY2z3K6KxpCuDd2r/4DX9EibypHZg7LasKkSxoCuh/Xxmt3ag56OENmPqdqjtdqK20uN1vWb/5XerYYWwKmKxqGigM7dUIPF/cGviN6qkdqTsRDY2+uK1sSa65jZu7rdppUcD00="
+  "answer": "EEkCBQQHG0RGEggUbBMeD1NGBxsTGRw7AENXEggUwbKzwa6jh/zxUIP83cGujNmWidq5iRDf1MuN9fCb9JkS27+iDdyjlNy4y4b0xITz9Q3YgYLclYESxpqbh/75m+PTgq6XERAaD0JdQUVHAgQPUlJVhLa23ISixrumDdyty4HZxEia9ZnYgr7appUeDdqD+4f/4IP9/Q3esp7aqa3esKgThvnpXEib9K3Zibbdp6USwa6TgdPVUIT04Q3YhZ7cn4zZnZnf/PtBQoT89caEsN+ynREAwbuvS1pRm97zg5S+3JW2Dd2spdyk44Dq1EZXgq+a3K+2DdqwtduK74HR8Eib2KjYgLrbuY3ZiIwTh/PPmtrLgqaWHhLapaneiqETh+jgnPbnScaorNiNvNuBkRDfye6N7dxXg52y25Gexr62Ddyu34DEzEic+5rZgKnalJnfuKzY4M9PUIXz2MG5rNm5qRHesIje8/6N7ehXha+e2oOCDd2SqduF64blwEib96XZvaoWwa+Xwbuuh/bVm+PTRw9P"
 }
