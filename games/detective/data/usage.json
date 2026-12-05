@@ -235,6 +235,13 @@
       "title": "사라진 참치 츄르 사건",
       "source": "backup",
       "usd": 0
+    },
+    {
+      "no": 33,
+      "date": "2026-12-07",
+      "title": "사라진 훈제 연어 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -245,9 +252,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 7,
-        "input_tokens": 1937,
-        "output_tokens": 2205
+        "calls": 10,
+        "input_tokens": 3264,
+        "output_tokens": 3424
       }
     }
   }
