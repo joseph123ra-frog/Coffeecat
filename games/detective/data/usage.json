@@ -242,6 +242,13 @@
       "title": "사라진 훈제 연어 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 34,
+      "date": "2026-12-08",
+      "title": "사라진 새우 칩 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -252,9 +259,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 10,
-        "input_tokens": 3264,
-        "output_tokens": 3424
+        "calls": 13,
+        "input_tokens": 4602,
+        "output_tokens": 4595
       }
     }
   }

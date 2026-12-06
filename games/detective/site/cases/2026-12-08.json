@@ -1,0 +1,70 @@
+{
+  "no": 34,
+  "date": "2026-12-08",
+  "title": "사라진 새우 칩 사건",
+  "intro": "바닷가 민박집 거실에 놓아둔 특급 새우 칩 한 봉지가 감쪽같이 사라졌다냥! 깝휘캣 탐정이 범인을 찾아야 한다냥.",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "모모",
+      "fur": "주황",
+      "desc": "잠꾸러기 뚱냥이"
+    },
+    {
+      "id": "B",
+      "name": "나비",
+      "fur": "흰색",
+      "desc": "깔끔 떨기 대장"
+    },
+    {
+      "id": "C",
+      "name": "호두",
+      "fur": "고등어",
+      "desc": "호기심 대마왕"
+    },
+    {
+      "id": "D",
+      "name": "치즈",
+      "fur": "갈색",
+      "desc": "간식 사냥꾼"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "부엌 쓰레기통",
+      "text": "A 모모는 오후 1시부터 3시까지 마당 평상 위에서 한 번도 안 일어났다고 집사가 증언했다냥."
+    },
+    {
+      "id": "c2",
+      "label": "바닥 발자국",
+      "text": "간식 봉지 옆에 남은 작은 발자국은 턱이 낮은 3cm 크기였다냥."
+    },
+    {
+      "id": "c3",
+      "label": "주방 찬장",
+      "text": "찬장 위에는 아무런 흔적도 없고 새우 칩 봉지는 거실 식탁에서만 발견되었다냥."
+    },
+    {
+      "id": "c4",
+      "label": "거실 CCTV",
+      "text": "오후 2시 정각, B 나비는 1층 창가에서 낮잠을 자고 있었다냥."
+    },
+    {
+      "id": "c5",
+      "label": "식탁 밑 털",
+      "text": "새우 칩 봉지 주변에 고등어 무늬 털이 3개 떨어져 있었다냥."
+    },
+    {
+      "id": "c6",
+      "label": "창가 방명록",
+      "text": "D 치즈는 오후 2시 10분부터 3시까지 2층 방에서 새우 알레르기 약을 먹고 쉬고 있었다냥."
+    },
+    {
+      "id": "c7",
+      "label": "테라스 화분",
+      "text": "C 호두는 오후 1시 50분부터 2시 30분까지 거실 식탁 의자 밑에 숨어 새우 칩 냄새를 맡고 있었다냥."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbhMeD1NNBxsTGRw7AENXEggUxoGmxruPgNv1m/b7ScaxtN61pd2lvRDS3NOK1+RXhZ2K3K+yDd26tdqI60uN5+6b/qXZu5bdrpQTDxwaGAQNBRweBkMQChB0xrumDXN7Pz1BnP37goue24KiwayGxpGkR0sgm+LjScaVuNm9lBHei63U/dON7NScyLEeEHbdp6USH9yA3kuN5eScz4HZgKbasIXZjKwYh8v9nPHPgr2b27m+xrqWAxB8gOH1UIPH9cGsoNiDgBHZuLzTx9ON5/hXhbCq3LmaxoGpwaWgh8zhm8/7ScG5rNiGqdq+rRDUzfaLwdicyLES256CwZK2x4C4S4b45YTX/MaiqNmfnR0SwbulhujgUIPH+A3ftIrcno0SxpqRgdnIUIP83cGvtBLdr5nYlYQYKEuM6NCc+L3YgLIWxoOmwa2Ah/Xkm+P/gqaWERBL"
+}
