@@ -1,70 +1,70 @@
 {
-  "no": 34,
-  "date": "2026-12-08",
-  "title": "사라진 새우 칩 사건",
-  "intro": "바닷가 민박집 거실에 놓아둔 특급 새우 칩 한 봉지가 감쪽같이 사라졌다냥! 깝휘캣 탐정이 범인을 찾아야 한다냥.",
+  "no": 35,
+  "date": "2026-12-09",
+  "title": "옮겨진 책갈피 사건",
+  "intro": "도서관 창가의 책갈피 5장이 쿠션 아래로 옮겨졌다. 오후 2시에는 책상 위에 있었고, 2시 10분에 자리를 지키던 사서가 발견했다. 그 사이 도서관에 있던 고양이는 네 마리뿐이다.",
   "suspects": [
     {
       "id": "A",
-      "name": "모모",
-      "fur": "주황",
-      "desc": "잠꾸러기 뚱냥이"
+      "name": "나비",
+      "fur": "삼색",
+      "desc": "반짝이는 물건을 모으는 고양이"
     },
     {
       "id": "B",
-      "name": "나비",
-      "fur": "흰색",
-      "desc": "깔끔 떨기 대장"
+      "name": "후추",
+      "fur": "턱시도",
+      "desc": "쿠션을 좋아하는 낮잠 대장"
     },
     {
       "id": "C",
-      "name": "호두",
-      "fur": "고등어",
-      "desc": "호기심 대마왕"
+      "name": "감자",
+      "fur": "갈색",
+      "desc": "사서와 함께 일하는 고양이"
     },
     {
       "id": "D",
-      "name": "치즈",
-      "fur": "갈색",
-      "desc": "간식 사냥꾼"
+      "name": "은비",
+      "fur": "고등어",
+      "desc": "창가에서 새를 구경하는 고양이"
     }
   ],
   "clues": [
     {
       "id": "c1",
-      "label": "부엌 쓰레기통",
-      "text": "A 모모는 오후 1시부터 3시까지 마당 평상 위에서 한 번도 안 일어났다고 집사가 증언했다냥."
+      "label": "인형 확인",
+      "text": "턱시도 인형은 사서가 1시부터 쿠션 옆에 둔 것이다. 인형 주변 종이 조각에도 금색 가루가 묻어 있다."
     },
     {
       "id": "c2",
-      "label": "바닥 발자국",
-      "text": "간식 봉지 옆에 남은 작은 발자국은 턱이 낮은 3cm 크기였다냥."
+      "label": "창가 영상",
+      "text": "2시부터 2시 10분까지 찍힌 연속 영상에서 은비는 잠긴 투명 새 구경방 안에 있다. 문은 사서가 2시 11분에 열어 주었다."
     },
     {
       "id": "c3",
-      "label": "주방 찬장",
-      "text": "찬장 위에는 아무런 흔적도 없고 새우 칩 봉지는 거실 식탁에서만 발견되었다냥."
+      "label": "쿠션 뒤지기",
+      "text": "쿠션 아래에서 책갈피 5장과 빈 수집 상자 뚜껑이 나왔다. 뚜껑에는 새로 묻은 금색 종이 가루가 있다."
     },
     {
       "id": "c4",
-      "label": "거실 CCTV",
-      "text": "오후 2시 정각, B 나비는 1층 창가에서 낮잠을 자고 있었다냥."
+      "label": "반납대 기록",
+      "text": "사서는 2시부터 2시 10분까지 감자를 안고 반납대에 있었다. 두 마리가 함께 찍힌 연속 영상에도 감자는 한 번도 내려가지 않는다."
     },
     {
       "id": "c5",
-      "label": "식탁 밑 털",
-      "text": "새우 칩 봉지 주변에 고등어 무늬 털이 3개 떨어져 있었다냥."
+      "label": "나비에게 묻기",
+      "text": "나비가 빈 수집 상자를 꼭 안고 있다. “상자가 비면 허전하다냥. 책갈피가 예뻐서 구경은 했다냥.”"
     },
     {
       "id": "c6",
-      "label": "창가 방명록",
-      "text": "D 치즈는 오후 2시 10분부터 3시까지 2층 방에서 새우 알레르기 약을 먹고 쉬고 있었다냥."
+      "label": "휴게실 확인",
+      "text": "후추는 1시 55분에 잠긴 휴게실에 들어갔다. 사서가 2시 15분에 열어 줄 때까지 방 안 영상에 계속 찍혔다."
     },
     {
       "id": "c7",
-      "label": "테라스 화분",
-      "text": "C 호두는 오후 1시 50분부터 2시 30분까지 거실 식탁 의자 밑에 숨어 새우 칩 냄새를 맡고 있었다냥."
+      "label": "책상 살펴보기",
+      "text": "책상에서 쿠션까지 책갈피와 같은 금색 종이 조각 3개가 이어진다. 쿠션 옆에는 턱시도 무늬 인형이 놓여 있다."
     }
   ],
-  "answer": "EEkCBQQHG0RGEggUbhMeD1NNBxsTGRw7AENXEggUxoGmxruPgNv1m/b7ScaxtN61pd2lvRDS3NOK1+RXhZ2K3K+yDd26tdqI60uN5+6b/qXZu5bdrpQTDxwaGAQNBRweBkMQChB0xrumDXN7Pz1BnP37goue24KiwayGxpGkR0sgm+LjScaVuNm9lBHei63U/dON7NScyLEeEHbdp6USH9yA3kuN5eScz4HZgKbasIXZjKwYh8v9nPHPgr2b27m+xrqWAxB8gOH1UIPH9cGsoNiDgBHZuLzTx9ON5/hXhbCq3LmaxoGpwaWgh8zhm8/7ScG5rNiGqdq+rRDUzfaLwdicyLES256CwZK2x4C4S4b45YTX/MaiqNmfnR0SwbulhujgUIPH+A3ftIrcno0SxpqRgdnIUIP83cGvtBLdr5nYlYQYKEuM6NCc+L3YgLIWxoOmwa2Ah/Xkm+P/gqaWERBL"
+  "answer": "EEkCBQQHG0RGEggUbBMeD1NMBxsTGRw7AENXEggUwbKzwa6ph/zxUIP83cGujNmWidq5iRDV1MuN9fCb9JkS27+iDdyjlNyyy4b0xITz9Q3YgYLclYESxpqRh/75m+PTgq6XERAaD0JdQUVNAgQPUlJVhLa23ISixrumDdyny4HZxEia9ZnYgr7appUeDdqJ+4f/4IP9/Q3esp7aqa3esKgZhvnpXEib9K3Zibbdp6USwa6ZgdPVUIT04Q3YhZ7cn4zZnZnV/PtBQoT89caEsN+ynREAwbulS1pRm97zg5S+3JW2Dd2spdyu44Dq1EZXgq+a3K+2DdqwtduA74HR8Eib2KjYgLrbuY3ZiIwZh/PPmtrLgqaWHhLapaneiqEZh+jgnPbnScaorNiNvNuBkRDVye6N7dxXg52y25Gexr62Ddyk34DEzEic+5rZgKnalJnfuKzS4M9PUIXz2MG5rNm5qRHesIjU8/6N7ehXha+e2oOCDd2SqduP64blwEib96XZvaoWwa+Xwbukh/bVm+PTRw9P"
 }

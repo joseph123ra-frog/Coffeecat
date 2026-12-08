@@ -1,0 +1,70 @@
+{
+  "no": 36,
+  "date": "2026-12-10",
+  "title": "세탁소 상자 찢기 사건",
+  "intro": "세탁소 카펫 위에 쌓아둔 택배 상자가 엉망으로 찢어졌단다! 털 뭉치와 발자국이 어지럽게 널려 있는 이곳에서 범인은 누구일까?",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "나비",
+      "fur": "흰색",
+      "desc": "높은 곳을 싫어하는 소심이냥"
+    },
+    {
+      "id": "B",
+      "name": "치즈",
+      "fur": "주황",
+      "desc": "종이 뜯기가 특기인 장난꾸러기냥"
+    },
+    {
+      "id": "C",
+      "name": "까망",
+      "fur": "검정",
+      "desc": "세탁소 구석이 아예 안방인 고양이냥"
+    },
+    {
+      "id": "D",
+      "name": "모과",
+      "fur": "갈색",
+      "desc": "오후 2시엔 언제나 낮잠을 자냥"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "세탁소 주인 증언",
+      "text": "나비는 오후 2시에 가게 입구 선반 위에 있었는데, 선반에서 내려온 적이 없다냥."
+    },
+    {
+      "id": "c2",
+      "label": "CCTV 확인",
+      "text": "오후 2시 정각에 모과는 카운터 아래 방석에서 쿨쿨 자고 있었어냥."
+    },
+    {
+      "id": "c3",
+      "label": "발자국 대조",
+      "text": "찢어진 상자 옆에는 아주 커다란 발자국이 남았어. 까망이의 발 크기와 딱 맞네냥!"
+    },
+    {
+      "id": "c4",
+      "label": "까망이 심문",
+      "text": "까망이는 \"나는 발만 컸지 종이 뜯는 건 질색이야냥!\" 하고 억울해했어."
+    },
+    {
+      "id": "c5",
+      "label": "상자 밑 모서리",
+      "text": "상자가 찢긴 높이는 바닥에서 30cm야. 선반 위(150cm)에만 있던 나비는 닿을 수 없지냥."
+    },
+    {
+      "id": "c6",
+      "label": "떨어진 털뭉치",
+      "text": "상자 안쪽에서 주황색 털뭉치가 발견되었어. 선반 위 높은 곳까지 닿는 건 누굴까냥?"
+    },
+    {
+      "id": "c7",
+      "label": "간식 그릇 검사",
+      "text": "치즈는 오후 2시에 상자 앞에서 신나게 종이를 물어뜯고 있었지냥!"
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbxMeD1JFBxsTGRw7AENXEggUwKaWwKaUR0uN8+mb970S3LS6xpeex4GwS4DR5IT1xMaCpN60gNynmd2090uLx9CczqES266ZwaeGxoO0gMvZnM/3ScafoNm1iBAQARNDBAcUBAEYBw8IEtmchduBkdq6/0siMzwhQcGqlN+tqREAwbqsS4fp6IPe3QTZka4aDdqwtdqJ74Dr5EibypHerYoWwZevwaeIgdjdUIPx+8GvhBLdppneqa3byvdNUILO5caVrd6rmdq4uRHczOqN0PlXhaae256Owa2OxpCsS4DT5ITq0cGvhBLauLXZpqnc9u9BnfHihY2n3aefxrq6xrqURUuM8dhXgp2u3Kymx4SfDdq7w4fl7IP9/Q3Yib7diqzesIXbztdBnPXvhaae3LiSxq6Px4O8S4DG/IPkzcGVsNmRoRHZnonc9tON7dxXgpuy3K+OwKe6x4KQR0uN09Sa8ITes7sWwLWKxpy5h9L5nPH3ScGxsd6ovRHeuK8QgMHImtregqaG3K+CDd2VqdqC/4f8yEib0LXelrrdiI0Sx4GwgM3NnerCgqa627mSAxNP"
+}

@@ -256,6 +256,13 @@
       "title": "옮겨진 책갈피 사건",
       "source": "backup",
       "usd": 0
+    },
+    {
+      "no": 36,
+      "date": "2026-12-10",
+      "title": "세탁소 상자 찢기 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -266,9 +273,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 14,
-        "input_tokens": 4602,
-        "output_tokens": 4595
+        "calls": 17,
+        "input_tokens": 5983,
+        "output_tokens": 5740
       }
     }
   }
