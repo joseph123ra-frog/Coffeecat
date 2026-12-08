@@ -1,70 +1,70 @@
 {
-  "no": 33,
-  "date": "2026-12-07",
-  "title": "사라진 훈제 연어 사건",
-  "intro": "캠핑장 텐트 안에서 집사가 아끼던 훈제 연어가 감쪽같이 사라졌어요! 텐트 안을 뒤져 범인을 찾아야 합니다냥.",
+  "no": 34,
+  "date": "2026-12-08",
+  "title": "사라진 새우 칩 사건",
+  "intro": "바닷가 민박집 거실에 놓아둔 특급 새우 칩 한 봉지가 감쪽같이 사라졌다냥! 깝휘캣 탐정이 범인을 찾아야 한다냥.",
   "suspects": [
     {
       "id": "A",
-      "name": "나비",
-      "fur": "흰색",
-      "desc": "물가를 좋아하는 우아한 고양이"
+      "name": "모모",
+      "fur": "주황",
+      "desc": "잠꾸러기 뚱냥이"
     },
     {
       "id": "B",
-      "name": "치즈",
-      "fur": "주황",
-      "desc": "점프가 조금 아쉬운 뚱뚱이"
+      "name": "나비",
+      "fur": "흰색",
+      "desc": "깔끔 떨기 대장"
     },
     {
       "id": "C",
-      "name": "구름",
-      "fur": "회색",
-      "desc": "은밀하게 움직이는 삼색이 친구"
+      "name": "호두",
+      "fur": "고등어",
+      "desc": "호기심 대마왕"
     },
     {
       "id": "D",
-      "name": "밤이",
-      "fur": "검정",
-      "desc": "생선 구경을 제일 좋아하는 탐식가"
+      "name": "치즈",
+      "fur": "갈색",
+      "desc": "간식 사냥꾼"
     }
   ],
   "clues": [
     {
       "id": "c1",
-      "label": "쓰레기통 뒤지기",
-      "text": "쓰레기통 안에서 구름이의 이름표가 달린 목걸이가 발견되었다."
+      "label": "부엌 쓰레기통",
+      "text": "A 모모는 오후 1시부터 3시까지 마당 평상 위에서 한 번도 안 일어났다고 집사가 증언했다냥."
     },
     {
       "id": "c2",
-      "label": "발자국 조사",
-      "text": "연어 아래에 남은 작은 발자국은 밤이의 것과 똑 닮아 모두를 놀라게 했다."
+      "label": "바닥 발자국",
+      "text": "간식 봉지 옆에 남은 작은 발자국은 턱이 낮은 3cm 크기였다냥."
     },
     {
       "id": "c3",
-      "label": "높이 측정",
-      "text": "훈제 연어는 180cm 높이에 매달려 있었다. 키가 20cm인 치즈는 뛰어도 80cm까지만 닿는다."
+      "label": "주방 찬장",
+      "text": "찬장 위에는 아무런 흔적도 없고 새우 칩 봉지는 거실 식탁에서만 발견되었다냥."
     },
     {
       "id": "c4",
-      "label": "텐트 입구 확인",
-      "text": "\"오후 2시에 텐트 안에서 수상한 회색 털을 봤어냥!\" 강아지 멍멍이가 증언했다."
+      "label": "거실 CCTV",
+      "text": "오후 2시 정각, B 나비는 1층 창가에서 낮잠을 자고 있었다냥."
     },
     {
       "id": "c5",
-      "label": "C구름이의 알리바이",
-      "text": "\"나는 오후 2시에 밤이랑 같이 나무 그늘에 있었는데?\" 하지만 밤이는 그 시간에 텐트에 있었다."
+      "label": "식탁 밑 털",
+      "text": "새우 칩 봉지 주변에 고등어 무늬 털이 3개 떨어져 있었다냥."
     },
     {
       "id": "c6",
-      "label": "밤이의 증언",
-      "text": "\"나는 텐트 주변에 갔지만 연어는 구름이가 낚아채는 걸 봤어냥!\" 밤이가 억울해하며 말했다."
+      "label": "창가 방명록",
+      "text": "D 치즈는 오후 2시 10분부터 3시까지 2층 방에서 새우 알레르기 약을 먹고 쉬고 있었다냥."
     },
     {
       "id": "c7",
-      "label": "낚시터 영수증",
-      "text": "나비는 오후 1시부터 3시까지 1km 떨어진 계곡에서 물고기를 잡고 있었다."
+      "label": "테라스 화분",
+      "text": "C 호두는 오후 1시 50분부터 2시 30분까지 거실 식탁 의자 밑에 숨어 새우 칩 냄새를 맡고 있었다냥."
     }
   ],
-  "answer": "EEkCBQQHG0RGEggUbhMeD1NCBxsTGRw7AENXEggUxqKWwYyHgODFm+vSSA3ep4Lau4XYnbAXgO/pm8TDScaVq96opd2kmRDc2N+N58Sb7bES2oWOxpa+Ddyx+4f89Eic5bnZu5bdrpRMDxwVGAQNBRweBkMQChDdr6nZlLTc4f9BnPD2haWq3JSrwa2OxpGrS4f0/IPRxcaCpN6rmduCrRDbzfaK2u2c+bXYg5IaDd2LtdyR44Dr5Eia64nYgLIWwa+jwaWzS4Dqz4TQ6Q3epbjasY3ZhIAbS4DR1ITq3ca4pBLdh5jYn5nb9ftBnM7qhbuK3K6KxpCuDduF/4f8yITq3Q3epbbdpqnesLQXhvL0nOPThLO6EN6joRHepagXh/XpnOLCgqa627mSAxHZnazb9fuLxcVXgri+256OwaaiDduHz4f8xILH6Q3erarapp3ep5Tc9MeN68ib9ZHZsqoWx4Sexpazh/bVnPXvScC2iNiFkRHZh5nd2tON7dxbSceFiNmQgduBjRDc28+N7dyb9LUS3JSrwaeKwayLgMr9UILCxcaUtN6rmduCrRDbzO+Kwvyb96nerYYWwKinwbuThv7VnM/mgqa627mSDBNP"
+  "answer": "EEkCBQQHG0RGEggUbhMeD1NNBxsTGRw7AENXEggUxoGmxruPgNv1m/b7ScaxtN61pd2lvRDS3NOK1+RXhZ2K3K+yDd26tdqI60uN5+6b/qXZu5bdrpQTDxwaGAQNBRweBkMQChB0xrumDXN7Pz1BnP37goue24KiwayGxpGkR0sgm+LjScaVuNm9lBHei63U/dON7NScyLEeEHbdp6USH9yA3kuN5eScz4HZgKbasIXZjKwYh8v9nPHPgr2b27m+xrqWAxB8gOH1UIPH9cGsoNiDgBHZuLzTx9ON5/hXhbCq3LmaxoGpwaWgh8zhm8/7ScG5rNiGqdq+rRDUzfaLwdicyLES256CwZK2x4C4S4b45YTX/MaiqNmfnR0SwbulhujgUIPH+A3ftIrcno0SxpqRgdnIUIP83cGvtBLdr5nYlYQYKEuM6NCc+L3YgLIWxoOmwa2Ah/Xkm+P/gqaWERBL"
 }
