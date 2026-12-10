@@ -6,10 +6,10 @@
     }
   },
   "usedBackups": [
-    "003.json",
     "004.json",
     "001.json",
-    "002.json"
+    "002.json",
+    "003.json"
   ],
   "history": [
     {
@@ -263,6 +263,13 @@
       "title": "세탁소 상자 찢기 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 37,
+      "date": "2026-12-11",
+      "title": "뒤바뀐 꽃리본 사건",
+      "source": "backup",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -273,7 +280,7 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 17,
+        "calls": 18,
         "input_tokens": 5983,
         "output_tokens": 5740
       }
