@@ -1,0 +1,70 @@
+{
+  "no": 38,
+  "date": "2026-12-12",
+  "title": "사라진 마른멸치 사건",
+  "intro": "바닷가 민박집 평상 위에 올려둔 특제 마른멸치 한 접시가 감쪽같이 사라졌다냥! 깝휘캣 탐정이 범인을 찾아야 한다냥.",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "치즈",
+      "fur": "주황",
+      "desc": "높은 곳을 아주 무서워한다."
+    },
+    {
+      "id": "B",
+      "name": "나비",
+      "fur": "흰색",
+      "desc": "오후 2시부터 방에 있었다."
+    },
+    {
+      "id": "C",
+      "name": "코코",
+      "fur": "고등어",
+      "desc": "생선 냄새를 기가 막히게 맡는다."
+    },
+    {
+      "id": "D",
+      "name": "모래",
+      "fur": "회색",
+      "desc": "마당 그늘에서 낮잠을 잤다."
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "평상 밑 발자국",
+      "text": "평상 아래에 선명한 고양이 발자국이 남았다. 흰색 털과 비슷한 무늬가 보였다."
+    },
+    {
+      "id": "c2",
+      "label": "방명록 증언",
+      "text": "집사는 \"나비는 오후 2시부터 방에서 나와 자고 있었다\"고 증언했다. 사건은 오후 2시 30분에 벌어졌다."
+    },
+    {
+      "id": "c3",
+      "label": "부엌 찬장 조사",
+      "text": "멸치 접시는 2미터 높이의 높은 찬장 위에서 발견되었다. 치즈는 \"난 높은 곳은 절대 못 올라가\"라고 말했다."
+    },
+    {
+      "id": "c4",
+      "label": "빈 접시의 냄새",
+      "text": "사라진 접시에서 고등어 무늬 코코가 좋아하는 캣닢 향수가 살짝 묻어 있는 것을 발견했다."
+    },
+    {
+      "id": "c5",
+      "label": "창문 틈새 털뭉치",
+      "text": "찬장 옆 창문 틈에 고등어 무늬 털이 껴 있었다."
+    },
+    {
+      "id": "c6",
+      "label": "마당 그늘 확인",
+      "text": "모래는 오후 2시부터 3시까지 마당 그늘에서 한 발자국도 안 움직이고 잠만 잤다고 괭이 이웃들이 증언했다."
+    },
+    {
+      "id": "c7",
+      "label": "부엌 CCTV 확인",
+      "text": "CCTV에 따르면 범인은 2미터 위 찬장에 가볍게 뛰어올라 멸치를 훔쳐 먹었다."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbhMeD1JHBxsTGRw7AENXEggUxqKWwY2CgODFm+vSSA3ZmYralKnYnbESgO/pm8TDSceBkN6wodynmd2290uLx9CczqES3IKOway2Dd2684HR8Eib/qvep7rdppXZrpQTSUdDAwcbHFlbX1wUFxPelKnezeNJMUGc47kS27SkwayyDduB2If89EicxZnetK7atr3fuKnY2MtBnNjbhbOX3KWmDdqYlhHe88eK7dSd2a3etK4WwLK6xqyPR0uK8vCc0Kkachvdp6USxoOmhv3oUIT89ceCtBLauL3Zi53Z2/+N7dyd2a0S3Ky+waeGDdyx44D8zURXgoea26yuBXUbxrumS4DG+IP80MGloN6ysRHes6HY2MtBnPb/hbuGEN+1pdqvkNynwoDq+IP8zQMS3b2/wbKzDdqC+kuKwPSb973YhZ/asLESxrOqgNLlWCpegoiOEN6rtd25gdyn84HT/EiczqHZo67dp6USwKaFgdvpm87bgqemENm9hd22sd2q64fG8IPQ5Q3epb7di53ZnaXe9t+N5/hXhbCq3aeCDd2Ssd2r04Dx2YP84ca5lBwWx4OCx4SfS4fRzYPb0Q3fu7rasKkSwLWKgdjdUITNysa5khLbu5TepanY2+tBmtj3goue3bCSxrumDd2P/4fc5EA0QMeCsBLdn6XesIne9e6K++Cc4okcEk8="
+}
