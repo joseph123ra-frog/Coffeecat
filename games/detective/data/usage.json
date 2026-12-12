@@ -277,6 +277,13 @@
       "title": "사라진 마른멸치 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 39,
+      "date": "2026-12-13",
+      "title": "사라진 방울 가위 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -287,9 +294,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 25,
-        "input_tokens": 9491,
-        "output_tokens": 9293
+        "calls": 28,
+        "input_tokens": 10858,
+        "output_tokens": 10438
       }
     }
   }

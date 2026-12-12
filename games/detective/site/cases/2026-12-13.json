@@ -1,0 +1,70 @@
+{
+  "no": 39,
+  "date": "2026-12-13",
+  "title": "사라진 방울 가위 사건",
+  "intro": "고양이 미용실에서 가장 아끼는 반짝이는 방울 가위가 사라졌다냥! 오전 10시 털 정리 직후에 벌어진 일이다.",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "미미",
+      "fur": "흰색",
+      "desc": "털을 빗는 걸 제일 좋아한다냥"
+    },
+    {
+      "id": "B",
+      "name": "나비",
+      "fur": "삼색",
+      "desc": "가위 소리를 무서워한다냥"
+    },
+    {
+      "id": "C",
+      "name": "레오",
+      "fur": "검정",
+      "desc": "반짝이는 걸 보면 못 참는다냥"
+    },
+    {
+      "id": "D",
+      "name": "초코",
+      "fur": "주황",
+      "desc": "항상 캣닢 차를 마신다냥"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "거울 앞 조사",
+      "text": "거울 앞에 나비의 발자국이 남아있어 나비가 범인처럼 보이지만, 오전 10시에는 손톱 손질을 받고 있었다냥."
+    },
+    {
+      "id": "c2",
+      "label": "CCTV 돌려보기",
+      "text": "CCTV 화면에서 레오가 반짝이는 가위를 물고 샴푸실로 들어가는 모습이 찍혔다냥!"
+    },
+    {
+      "id": "c3",
+      "label": "카운터 확인",
+      "text": "초코는 오전 10시에 카운터 옆 의자에 앉아 캣닢 차를 마시고 있었다냥."
+    },
+    {
+      "id": "c4",
+      "label": "샴푸실 안쪽",
+      "text": "레오는 오전 10시 정각에 샴푸실 안쪽에서 홀로 나왔다고 한다. 알리바이가 없다냥."
+    },
+    {
+      "id": "c5",
+      "label": "쓰레기통 조사",
+      "text": "쓰레기통 안에서 방울 가위를 찾았지만 가위는 무사하다냥. 누구의 흔적도 없다."
+    },
+    {
+      "id": "c6",
+      "label": "가위집 살펴보기",
+      "text": "가위집 안쪽에 검은색 털 한 가닥이 남아있다냥. 레오의 털과 정확히 일치한다."
+    },
+    {
+      "id": "c7",
+      "label": "대기실 방석",
+      "text": "미미는 오전 9시부터 11시까지 대기실 방석 위에서 낮잠을 잤다고 집사가 증언했다냥."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbhMeD1JGBxsTGRw7AENXEggUxoGqwZaugdrRm8jThamuENiBldqVoRHZ2+uN1+id2o0S27S2x4KSDd243Yf2+IP8zcaxlRMUARNBQl1GHwIOHkpNS8awqNmPqdq4uRHZ2tuN6tBXhbisENmGsd2svduGxkuK5eScxZXep6IWwayqwbqfh+HFm/fbhbaS3K6KxrOqDd21+4bnwUib773el7oWwaS+xpefgNv1nPXDgoyuEN6Wsd2rldqj94Dq1EZXgoKK252OxrumDdqxxYf/0Eib/KHZlp7dnaXesIXYyvdNUITD4cGPpNm8uRHenZkTgMzpnOPXScGnvNmQgdqCud2u34DA7EibybHeqYrdva3ZppUdS4HQwITt0Q3epawWxoGuwa+jgd7MnPX3ScClh9iGpdqUgdq5/0uK+8Cb7bHeqLLcnpEeDduD64f99ITQ+MGvqBLcn7HesLEThu/ZmtvLSW5xZGQWwamzwbKyh/bVUIPX4cGqlNmTkRHftKTf4M+M5fRXgp+m3K+Owa2OxpCvS4HR8IPRxcCwmNm9iR8QUA=="
+}
