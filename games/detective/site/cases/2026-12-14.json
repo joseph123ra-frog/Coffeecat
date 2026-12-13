@@ -1,0 +1,70 @@
+{
+  "no": 40,
+  "date": "2026-12-14",
+  "title": "사라진 분필 낙서 사건",
+  "intro": "어느 날 오후, 학교 과학실 칠판에 누군가 몰래 '귀여운 깝휘캣 다녀감'이라고 적어두었다. 분필 가루가 흩날린 이 사건의 범인은 누구일까?",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "쿠키",
+      "fur": "주황",
+      "desc": "호기심 많고 낙서가 취미냥"
+    },
+    {
+      "id": "B",
+      "name": "나비",
+      "fur": "흰색",
+      "desc": "1층 휴게실 단골 슬리퍼냥"
+    },
+    {
+      "id": "C",
+      "name": "치즈",
+      "fur": "갈색",
+      "desc": "도서관 책상 위가 내 집냥"
+    },
+    {
+      "id": "D",
+      "name": "까망",
+      "fur": "검정",
+      "desc": "오후 내내 교정을 산책했냥"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "과학실 앞 발자국",
+      "text": "과학실 문 앞C 치즈의 발자국 모양 털뭉치가 발견되었다."
+    },
+    {
+      "id": "c2",
+      "label": "교정 CCTV 보기",
+      "text": "경비견의 증언에 의하면, 까망이는 오후 내내 학교 울타리 밖 산책로를 걸었다고 한다."
+    },
+    {
+      "id": "c3",
+      "label": "도서관 방명록",
+      "text": "도서관 사서 선생님은 치즈가 오후 2시부터 4시까지 도서관 창가에서 책을 읽었다고 증언했다."
+    },
+    {
+      "id": "c4",
+      "label": "쿠키의 방 검사",
+      "text": "쿠키의 오른쪽 앞발바닥에 하얀 분필 가루가 잔뜩 묻어 있었다."
+    },
+    {
+      "id": "c5",
+      "label": "1층 휴게실 확인",
+      "text": "새의 증언에 따르면, 나비는 오후 2시부터 4시까지 1층 휴게실에서 낮잠을 잤다고 한다."
+    },
+    {
+      "id": "c6",
+      "label": "칠판 살펴보기",
+      "text": "칠판에 적힌 글씨는 아주 작고 둥글둥글했다. 주변 바닥에 하얀 분필 가루가 발자국 모양으로 떨어져 있었다."
+    },
+    {
+      "id": "c7",
+      "label": "과학실 창문 밖",
+      "text": "창가에 놓인 화분 흙 위에 작은 고양이 발자국이 찍혀 있었다."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbBMeD1JBBxsTGRw7AENXEggUxqKWwY2EgODFm+vSSA3eiZLboaHesIUUgO/pm8TDScCluN6Wqdynmd2w90uLx9CcyZXerbYWxo6iwayAgODFm+vSSA8eEkFZQURGRF5aSVFDm+rvgpS227iiDQDelYQUhvfVmtr7haaWEN6jodqUgdqE/4f8xECc4oXetK4EBNqTsR0Uh9L5nM7/gqemENm5qd22sduA60uN5eScz4HZgKbasIUaxrqch+/9Q0GcyLEeENiPodqVsN2p34Dr5Eid3L3ekKcWwbOCwYCxS4f0/IPRxcaCpN6rmRnZppnY7/dVWYPW9Q3ZgqbasIneuqHY7/dBnMjrhbSK26Kfxrq6xrqQRUuNyfCbz6XeraoWxoGuwa+kgd7MUIXz0cafud6PtRnZppnY7/dUWYP9/Q3fp4XcnbnZi53f4f9Bm+Pfhamu3Kq2wa2OxrOsS4Du9ITz9ceGsBLauL3Zi53f2/+N7dycyLES3aeCwbe+xqGdgODpm+PTRw3ej5Lbr5XesKkUgNv9m9jjgqaX3KWmDdqelt2p60uKxuya/KkS2oK2xpKaBdq/w4fl7F5ehbSyEN6Pjdy+vd2p80uM7fybyawa27mewbWuHB0UXEKN7dxXgp+m3K+OwayGDd2Ly4bj1ITp7cGvtBLdh7TftKTZ9eNBmtj3goue3bCDxrq6xrqQRUkc"
+}

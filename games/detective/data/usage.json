@@ -284,6 +284,13 @@
       "title": "사라진 방울 가위 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 40,
+      "date": "2026-12-14",
+      "title": "사라진 분필 낙서 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -294,9 +301,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 28,
-        "input_tokens": 10858,
-        "output_tokens": 10438
+        "calls": 34,
+        "input_tokens": 13747,
+        "output_tokens": 12931
       }
     }
   }
