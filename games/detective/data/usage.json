@@ -291,6 +291,13 @@
       "title": "사라진 분필 낙서 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 41,
+      "date": "2026-12-15",
+      "title": "사라진 마른오징어 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -301,9 +308,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 34,
-        "input_tokens": 13747,
-        "output_tokens": 12931
+        "calls": 37,
+        "input_tokens": 15126,
+        "output_tokens": 14143
       }
     }
   }

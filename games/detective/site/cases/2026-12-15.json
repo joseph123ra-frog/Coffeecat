@@ -1,0 +1,70 @@
+{
+  "no": 41,
+  "date": "2026-12-15",
+  "title": "사라진 마른오징어 사건",
+  "intro": "오후 2시, 골목 생선가게 평상 위에 놓여 있던 말랑한 마른오징어가 감쪽같이 사라졌다냥! 사장님 아저씨가 눈을 붙인 10분 사이에 벌어진 일이다.",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "나비",
+      "fur": "주황",
+      "desc": "오후 내내 멀리서 낮잠 잔 치즈냥"
+    },
+    {
+      "id": "B",
+      "name": "코코",
+      "fur": "고등어",
+      "desc": "지붕 타기의 명수 고등어냥"
+    },
+    {
+      "id": "C",
+      "name": "치즈",
+      "fur": "흰색",
+      "desc": "다리가 짧은 귀여운 뚱냥"
+    },
+    {
+      "id": "D",
+      "name": "모모",
+      "fur": "검정",
+      "desc": "물고기를 무서워하는 까만 냥"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "D의 털 검사",
+      "text": "모모의 털에는 생선 비늘이나 짠 냄새가 전혀 없이 매우 깨끗하다냥."
+    },
+    {
+      "id": "c2",
+      "label": "오징어 냄새",
+      "text": "생선가게 구석에서 오징어 냄새가 진동하지만, 범인은 아직 찾지 못했다냥."
+    },
+    {
+      "id": "c3",
+      "label": "A의 알리바이",
+      "text": "나비는 오후 1시부터 3시까지 3km 떨어진 공원 벤치에 있었다고 경비 아저씨가 증언했다냥."
+    },
+    {
+      "id": "c4",
+      "label": "C의 키 측정",
+      "text": "치즈는 다리가 너무 짧아 1m 높이의 평상 위로 점프할 수 없다냥."
+    },
+    {
+      "id": "c5",
+      "label": "목격자 증언",
+      "text": "참새 짹짹이가 오후 2시 정각에 코코가 지붕 위를 뛰어가는 걸 봤다고 한다냥."
+    },
+    {
+      "id": "c6",
+      "label": "발자국 검사",
+      "text": "평상 위에는 고등어 태블릿 무늬와 비슷한 선명한 발자국이 남겨져 있다냥."
+    },
+    {
+      "id": "c7",
+      "label": "상인 인터뷰",
+      "text": "가게 아저씨는 까만 모모가 평소 생선 근처에도 안 간다고 말했다냥."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbxMeD1JABxsTGRw7AENXEggUwZq2x4i2hv7VnOzrSceFiNmRoR8cAxHZzOuKxv1XhbG23KWmwbWuDdyt14f/4Eic4okS25qPwaa6xrqRgOjEUUpbS15dXEdCRF5cDwsXgOn5m9HzgqemEAFdQBHZnacVgdjUnPPnhbqiEN6opd2kmRHZ4PeLwOyb6qwS24S+x4GyxruQhv75mtvXRQ3eiarai7nZp6UVh8zGnPX3Sca5lNmQgdqTsREEBkuK9vqb9Jnep6IWxrqNwZa1S4f0+oTr1cabgB4WxpuaxpudgOH1UIXz0cGloBLdlLXZp6nZ9t9BnP/xg56SEN61sN22jd2o70uK3Nyb7bHeq77buIUSxoOhh/bZnPXDScGntNm9tNq5pdq+z0VBm9jrhbOi2oebx4KODd2F04fi+ITq8Q3elq/au4neuqHZ7/dBnM/3gpun3K+yDdq5gdqT20uNzfyb1LnYgLIWxoOmwayNh/Xkm+P/gqaWERBL"
+}
