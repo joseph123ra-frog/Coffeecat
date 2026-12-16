@@ -6,10 +6,10 @@
     }
   },
   "usedBackups": [
-    "002.json",
     "003.json",
     "004.json",
-    "001.json"
+    "001.json",
+    "002.json"
   ],
   "history": [
     {
@@ -312,6 +312,13 @@
       "title": "사라진 참치 츄르 사건",
       "source": "backup",
       "usd": 0
+    },
+    {
+      "no": 44,
+      "date": "2026-12-18",
+      "title": "옮겨진 책갈피 사건",
+      "source": "backup",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -322,9 +329,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 39,
-        "input_tokens": 15126,
-        "output_tokens": 14143
+        "calls": 41,
+        "input_tokens": 15715,
+        "output_tokens": 14880
       }
     }
   }
