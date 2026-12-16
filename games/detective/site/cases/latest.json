@@ -1,70 +1,70 @@
 {
-  "no": 41,
-  "date": "2026-12-15",
-  "title": "사라진 마른오징어 사건",
-  "intro": "오후 2시, 골목 생선가게 평상 위에 놓여 있던 말랑한 마른오징어가 감쪽같이 사라졌다냥! 사장님 아저씨가 눈을 붙인 10분 사이에 벌어진 일이다.",
+  "no": 42,
+  "date": "2026-12-16",
+  "title": "찢어진 배달상자 사건",
+  "intro": "세탁소의 빈 배달상자 옆면에 둥근 구멍이 났다. 오후 4시에는 멀쩡했고 4시 6분에 발견했다. 세탁소에는 네 마리 고양이만 있었고 집사는 밖에 있었다.",
   "suspects": [
     {
       "id": "A",
-      "name": "나비",
-      "fur": "주황",
-      "desc": "오후 내내 멀리서 낮잠 잔 치즈냥"
+      "name": "콩이",
+      "fur": "회색",
+      "desc": "종이상자에 숨는 걸 좋아한다"
     },
     {
       "id": "B",
-      "name": "코코",
+      "name": "두리",
       "fur": "고등어",
-      "desc": "지붕 타기의 명수 고등어냥"
+      "desc": "빨래 구경을 좋아한다"
     },
     {
       "id": "C",
-      "name": "치즈",
-      "fur": "흰색",
-      "desc": "다리가 짧은 귀여운 뚱냥"
+      "name": "까미",
+      "fur": "검정",
+      "desc": "수건 위에서 자는 걸 좋아한다"
     },
     {
       "id": "D",
-      "name": "모모",
-      "fur": "검정",
-      "desc": "물고기를 무서워하는 까만 냥"
+      "name": "복실",
+      "fur": "삼색",
+      "desc": "뭐든 발로 꾹꾹 누른다"
     }
   ],
   "clues": [
     {
       "id": "c1",
-      "label": "D의 털 검사",
-      "text": "모모의 털에는 생선 비늘이나 짠 냄새가 전혀 없이 매우 깨끗하다냥."
+      "label": "복실 자리 영상",
+      "text": "복실은 4시부터 4시 6분까지 잠긴 휴게방의 카메라에 계속 찍혔다. 문은 집사가 돌아온 4시 10분까지 닫혀 있었다."
     },
     {
       "id": "c2",
-      "label": "오징어 냄새",
-      "text": "생선가게 구석에서 오징어 냄새가 진동하지만, 범인은 아직 찾지 못했다냥."
+      "label": "상자 살피기",
+      "text": "상자 구멍 아래에 회색 털과 새 종이 조각이 있다. 안쪽에는 작은 발톱 긁힌 자국 6개가 있다."
     },
     {
       "id": "c3",
-      "label": "A의 알리바이",
-      "text": "나비는 오후 1시부터 3시까지 3km 떨어진 공원 벤치에 있었다고 경비 아저씨가 증언했다냥."
+      "label": "복실에게 묻기",
+      "text": "복실의 앞발에 갈색 종잇조각이 붙어 있다. “점심에 종이봉투를 꾹꾹 눌렀다냥.” 봉투는 아직 복실 자리 옆에 있다."
     },
     {
       "id": "c4",
-      "label": "C의 키 측정",
-      "text": "치즈는 다리가 너무 짧아 1m 높이의 평상 위로 점프할 수 없다냥."
+      "label": "수건방 확인",
+      "text": "까미는 3시 50분부터 잠긴 수건방에 있었다. 4시 6분까지의 연속 영상에도 계속 보이고, 문은 4시 10분에 열렸다."
     },
     {
       "id": "c5",
-      "label": "목격자 증언",
-      "text": "참새 짹짹이가 오후 2시 정각에 코코가 지붕 위를 뛰어가는 걸 봤다고 한다냥."
+      "label": "보관방 영상",
+      "text": "4시부터 4시 6분까지 두리는 잠긴 유리 보관방에서 내내 빨래를 보고 있다. 집사가 4시 10분에 돌아와 문을 열었다."
     },
     {
       "id": "c6",
-      "label": "발자국 검사",
-      "text": "평상 위에는 고등어 태블릿 무늬와 비슷한 선명한 발자국이 남겨져 있다냥."
+      "label": "콩이 꼬리 확인",
+      "text": "콩이 꼬리 끝에 상자와 같은 흰 종이 조각이 2개 붙어 있다. “동그란 창문이 있으면 좋을 것 같았다냥…”"
     },
     {
       "id": "c7",
-      "label": "상인 인터뷰",
-      "text": "가게 아저씨는 까만 모모가 평소 생선 근처에도 안 간다고 말했다냥."
+      "label": "종이 비교하기",
+      "text": "상자는 겉이 흰색이고 안이 회색이다. 복실 발의 종이는 점심의 갈색 봉투와 색과 두께가 같다."
     }
   ],
-  "answer": "EEkCBQQHG0RGEggUbxMeD1JABxsTGRw7AENXEggUwZq2x4i2hv7VnOzrSceFiNmRoR8cAxHZzOuKxv1XhbG23KWmwbWuDdyt14f/4Eic4okS25qPwaa6xrqRgOjEUUpbS15dXEdCRF5cDwsXgOn5m9HzgqemEAFdQBHZnacVgdjUnPPnhbqiEN6opd2kmRHZ4PeLwOyb6qwS24S+x4GyxruQhv75mtvXRQ3eiarai7nZp6UVh8zGnPX3Sca5lNmQgdqTsREEBkuK9vqb9Jnep6IWxrqNwZa1S4f0+oTr1cabgB4WxpuaxpudgOH1UIXz0cGloBLdlLXZp6nZ9t9BnP/xg56SEN61sN22jd2o70uK3Nyb7bHeq77buIUSxoOhh/bZnPXDScGntNm9tNq5pdq+z0VBm9jrhbOi2oebx4KODd2F04fi+ITq8Q3elq/au4neuqHZ7/dBnM/3gpun3K+yDdq5gdqT20uNzfyb1LnYgLIWxoOmwayNh/Xkm+P/gqaWERBL"
+  "answer": "EEkCBQQHG0RGEggUbBMeD1JDBxsTGRw7AENXEggUxoGCxrqah+jgnPbnhbqiENm0mRHeu43c3t+K1+RXhLiuEN6GkNqeld2r70uK1+Sc+onYg5IWwbqEwaa+gODFm+vSSA8eEkFZQURGRF5YSVFDm/nngoue8oXclL3Zgon03IDSxYT8zcGvsBLdh5nZvKEWX4fq7IPB6cC2gBICwbquDQfd3e+LyeSbzq0S3KyWx4mGDdqGwkuN5eCb/r0S3Ky+waa6xrqSRUuK8sCb9K0S3I+fwayGx4G2S4fi8YTp+caXjBLanZPeurnd4M9PUILCxcabvd6rtRHft73a6OJBnezPg56OENiKgdqUgd2h+0uKxvGb9K0S3a+GDd2QqN2r34HR8Eibz7DYgYLdppUcDdqF3ofq1Eic2bHeraoWx4G6wbK/S4fD9YTq3ca4pBLajaHepp0WgN/oneDbScGTgNiGrN2vmdqr10uN7dyc26US3LCax4CGx4KKS4HV8IPXwQ3ep7TdppUcD0w="
 }

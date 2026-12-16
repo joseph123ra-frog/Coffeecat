@@ -6,10 +6,10 @@
     }
   },
   "usedBackups": [
-    "001.json",
     "002.json",
     "003.json",
-    "004.json"
+    "004.json",
+    "001.json"
   ],
   "history": [
     {
@@ -305,6 +305,13 @@
       "title": "찢어진 배달상자 사건",
       "source": "backup",
       "usd": 0
+    },
+    {
+      "no": 43,
+      "date": "2026-12-17",
+      "title": "사라진 참치 츄르 사건",
+      "source": "backup",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -315,7 +322,7 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 38,
+        "calls": 39,
         "input_tokens": 15126,
         "output_tokens": 14143
       }
