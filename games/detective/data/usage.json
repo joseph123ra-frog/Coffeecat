@@ -319,6 +319,13 @@
       "title": "옮겨진 책갈피 사건",
       "source": "backup",
       "usd": 0
+    },
+    {
+      "no": 45,
+      "date": "2026-12-19",
+      "title": "사라진 진주 조개 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -329,9 +336,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 41,
-        "input_tokens": 15715,
-        "output_tokens": 14880
+        "calls": 44,
+        "input_tokens": 17010,
+        "output_tokens": 15819
       }
     }
   }

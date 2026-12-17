@@ -1,0 +1,70 @@
+{
+  "no": 45,
+  "date": "2026-12-19",
+  "title": "사라진 진주 조개 사건",
+  "intro": "수족관 매표소 앞에 놓아둔 반짝이는 진주 조개 장식품이 사라졌다냥! 오후 2시부터 3시 사이에 누군가 가져갔다는데, 범인은 누구일까?",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "나비",
+      "fur": "흰색",
+      "desc": "낮잠을 좋아하는 하얀 고양이"
+    },
+    {
+      "id": "B",
+      "name": "치즈",
+      "fur": "주황",
+      "desc": "발이 꼬물꼬물한 아기 고양이"
+    },
+    {
+      "id": "C",
+      "name": "토비",
+      "fur": "고등어",
+      "desc": "반짝이는 걸 좋아하는 고양이"
+    },
+    {
+      "id": "D",
+      "name": "뭉치",
+      "fur": "회색",
+      "desc": "겁이 많은 회색 고양이"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "토비의 사물함",
+      "text": "사물함 안에서 반짝이는 진주 조개가 발견되었다냥!"
+    },
+    {
+      "id": "c2",
+      "label": "CCTV 확인",
+      "text": "오후 2시 30분에 고등어 털을 가진 고양이가 매표소 창문으로 쏙 들어갔다냥!"
+    },
+    {
+      "id": "c3",
+      "label": "입구 매점 훈수",
+      "text": "치즈는 그 시간에 매점에서 츄르를 먹고 있었다냥."
+    },
+    {
+      "id": "c4",
+      "label": "수족관 알바생 증언",
+      "text": "뭉치는 물을 너무 무서워해서 수족관 근처에도 못 갔다고 한다냥."
+    },
+    {
+      "id": "c5",
+      "label": "발자국 검사",
+      "text": "매표소 안의 발자국은 아주 작았다. 치즈의 발바닥보다 훨씬 컸다냥!"
+    },
+    {
+      "id": "c6",
+      "label": "매표소 일지",
+      "text": "나비는 오후 2시부터 3시까지 정문 안내 데스크에 있었다냥."
+    },
+    {
+      "id": "c7",
+      "label": "매표소 의자",
+      "text": "의자 위에 고등어무늬 털 한 가닥이 떨어져 있었다냥."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbhMeD1JMBxsTGRw7AENXEggUxoGqwZakgdrRm8jThamuENiBldqVoRHT2+uN1+id2o0S3LmAwaa6xrqdgOjEXkZZScGomd6ysdynmRHS4MeK7dSc6ogTEh4UXl5eWEVQBAVDSkqc67XZibbdp6USxryJh+HFnenbhbqiEN6opd2lpduKy0MgUITX9cGriBsaDd2Ltd2f44Dr5Eic2bHZgKbdppQSwLCVgdPRmtj3ScaVrt6RrRHeuLvV99eK2dhfKw3ekK7atIkbARHSxuKNyfCc47kS256Kway2DdqV34fl7ITs5cCnhBLdipXfvK3V7eeN5/hXgoeJENiGud24mNqy44Dq1EAzScGSrN6vlRgcDXJ6Pz2N6ehXhKuS24uywayqDd27x4DNzIXiwQES3baODdqCsduLx4f9zIPW9Q3ZgqbasInesLEZgdjBm/vGhbuGEN+yld2vqRHT2+uN1+xXhKuS24uyBXIbxpClS4b45YTX/Maimdm9pdq5iRAbFg=="
+}
