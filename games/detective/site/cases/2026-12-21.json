@@ -1,0 +1,70 @@
+{
+  "no": 47,
+  "date": "2026-12-21",
+  "title": "거울 낙서 사건",
+  "intro": "평화로운 고양이 미용실! 아침에 출근해보니 거울에 핑크색 물감으로 거대한 츄르 그림이 떡하니 그려져 있었다. 범인인 냥이를 찾아라!",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "레오",
+      "fur": "주황",
+      "desc": "발바닥이 핑크색인 장난꾸러기"
+    },
+    {
+      "id": "B",
+      "name": "치즈",
+      "fur": "갈색",
+      "desc": "츄르를 세상에서 제일 좋아하는 뚱냥이"
+    },
+    {
+      "id": "C",
+      "name": "나비",
+      "fur": "흰색",
+      "desc": "낮잠 자기 챔피언"
+    },
+    {
+      "id": "D",
+      "name": "콩이",
+      "fur": "고등어",
+      "desc": "다리가 숏다리인 아기 고양이"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "낮잠 목격담",
+      "text": "미용실 삼색이 아줌마 왈, \"나비(C)는 밤 10시부터 새벽 2시까지 카운터 아래에서 꼼짝도 않고 잤다냥.\""
+    },
+    {
+      "id": "c2",
+      "label": "거울 앞 발자국",
+      "text": "거울 밑에 찍힌 핑크색 발자국을 보니... 레오(A)의 발자국 모양이랑 완벽히 똑같다냥!"
+    },
+    {
+      "id": "c3",
+      "label": "거울 높이 측정",
+      "text": "낙서가 그려진 곳은 바닥에서 150cm 높이다. 키가 40cm인 콩이(D)가 닿기엔 너무 높다냥."
+    },
+    {
+      "id": "c4",
+      "label": "치즈의 앞치마",
+      "text": "치즈(B)의 앞치마 품에서 핑크색 물감 튜브와 츄르 냄새가 진동한다냥! 범인은 너다냥!"
+    },
+    {
+      "id": "c5",
+      "label": "CCTV 돌려보기",
+      "text": "CCTV를 보니 레오(A)는 핑크 발자국을 남겼지만, 낙서를 한 게 아니라 다른 애가 흘린 물감을 밟고 지나간 것뿐이었다냥!"
+    },
+    {
+      "id": "c6",
+      "label": "미용실 쓰레기통",
+      "text": "쓰레기통 안에는 빈 물감 통과 치즈(B)가 좋아하는 생선 뼈가 함께 버려져 있었다냥."
+    },
+    {
+      "id": "c7",
+      "label": "바닥 물감 분석",
+      "text": "낙서에 쓰인 물감 성분은 시중에 없는 고급 미용실 전용 핑크색으로, 평소 레오(A)는 이 물감을 쓰지 않는다냥."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbxMeD1FEBxsTGRw7AENXEggUxqKWwY6BgODFm+vSSA3YgYLat4neuqIRh9Plm83DgoiOENiBldqUgdiCy0uN+96b/qXerbYWxo6iwa+FgODFm+vSFw8eEkFZQURGRF1fSVFDm+rvgpS2GHEfxrumDdmzxYf/0Eib/KHZlp7dnaXesIbayvdNUITKwMGvhBpyBNq4uRLc6c+LwOhXhbOj3KeywbWuDd6R94f4yIPnwMa5uNm9iR8SxpK5h/PFWClegqemENmGsd2svdiExkuK5eScxZXep6IWwKaFx4K5gM3Nm+LjScGomd6rtd2svd6p64fG8IPQ5Q1xc2ZgxpSODd+33ob0xEicxZHYgKLasLUSxoKugdjBUITQ6cawqNiGqRHYn7Ha1PuN7uyb9JkS24KrwKmywZKJS4DNxILEycCnmN6rmRHei6/awe6K4MGc4qXZu5YYDd2Hsd6T7ofB8YTr1caTrBLajo3ZhYra4OON5/ib7bES256Kx4Giwa+FS4Dj6ITvzceBkBLavoHZjbrb09uM9t2b/r0S3a+iwZGzwa+FS4Dj2ITq6Q3eiarai7kabxvb2+tBm9rjhbCK3Kyzxrq6xrmVSkkc"
+}

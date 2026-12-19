@@ -333,6 +333,13 @@
       "title": "뒤바뀐 꽃리본 사건",
       "source": "backup",
       "usd": 0
+    },
+    {
+      "no": 47,
+      "date": "2026-12-21",
+      "title": "거울 낙서 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -343,9 +350,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 50,
-        "input_tokens": 19517,
-        "output_tokens": 17819
+        "calls": 54,
+        "input_tokens": 21613,
+        "output_tokens": 20220
       }
     }
   }
