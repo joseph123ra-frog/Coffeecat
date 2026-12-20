@@ -340,6 +340,13 @@
       "title": "거울 낙서 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 48,
+      "date": "2026-12-22",
+      "title": "엉망진창 텐트 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -350,9 +357,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 54,
-        "input_tokens": 21613,
-        "output_tokens": 20220
+        "calls": 57,
+        "input_tokens": 22980,
+        "output_tokens": 21499
       }
     }
   }
