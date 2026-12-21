@@ -6,10 +6,10 @@
     }
   },
   "usedBackups": [
-    "004.json",
     "001.json",
     "002.json",
-    "003.json"
+    "003.json",
+    "004.json"
   ],
   "history": [
     {
@@ -347,6 +347,13 @@
       "title": "엉망진창 텐트 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 49,
+      "date": "2026-12-23",
+      "title": "찢어진 배달상자 사건",
+      "source": "backup",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -357,7 +364,7 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 57,
+        "calls": 58,
         "input_tokens": 22980,
         "output_tokens": 21499
       }

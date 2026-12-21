@@ -1,70 +1,70 @@
 {
-  "no": 47,
-  "date": "2026-12-21",
-  "title": "거울 낙서 사건",
-  "intro": "평화로운 고양이 미용실! 아침에 출근해보니 거울에 핑크색 물감으로 거대한 츄르 그림이 떡하니 그려져 있었다. 범인인 냥이를 찾아라!",
+  "no": 48,
+  "date": "2026-12-22",
+  "title": "엉망진창 텐트 사건",
+  "intro": "캠핑장 텐트 안, 룰루랄라 걸어두었던 예쁜 캠핑 장식이 모두 엉망으로 엉켰다! 범인은 이 네 마리 고양이 중에 있다냥.",
   "suspects": [
     {
       "id": "A",
-      "name": "레오",
+      "name": "치즈",
       "fur": "주황",
-      "desc": "발바닥이 핑크색인 장난꾸러기"
+      "desc": "잠꾸러기 주황이냥"
     },
     {
       "id": "B",
-      "name": "치즈",
-      "fur": "갈색",
-      "desc": "츄르를 세상에서 제일 좋아하는 뚱냥이"
+      "name": "나비",
+      "fur": "삼색",
+      "desc": "털실이 좋은 삼색이냥"
     },
     {
       "id": "C",
-      "name": "나비",
+      "name": "모찌",
       "fur": "흰색",
-      "desc": "낮잠 자기 챔피언"
+      "desc": "장난꾸러기 흰둥이냥"
     },
     {
       "id": "D",
-      "name": "콩이",
-      "fur": "고등어",
-      "desc": "다리가 숏다리인 아기 고양이"
+      "name": "까망",
+      "fur": "검정",
+      "desc": "새침데기 검정이냥"
     }
   ],
   "clues": [
     {
       "id": "c1",
-      "label": "낮잠 목격담",
-      "text": "미용실 삼색이 아줌마 왈, \"나비(C)는 밤 10시부터 새벽 2시까지 카운터 아래에서 꼼짝도 않고 잤다냥.\""
+      "label": "텐트 기둥 확인",
+      "text": "기둥에 하얀 털 몇 가닥과 함께 모찌가 좋아하는 츄르 봉지가 떨어져 있다냥!"
     },
     {
       "id": "c2",
-      "label": "거울 앞 발자국",
-      "text": "거울 밑에 찍힌 핑크색 발자국을 보니... 레오(A)의 발자국 모양이랑 완벽히 똑같다냥!"
+      "label": "바닥의 털실",
+      "text": "텐트 구석에 삼색이 털과 털실 뭉치가 어지럽게 널려 있어 나비가 의심스럽다냥."
     },
     {
       "id": "c3",
-      "label": "거울 높이 측정",
-      "text": "낙서가 그려진 곳은 바닥에서 150cm 높이다. 키가 40cm인 콩이(D)가 닿기엔 너무 높다냥."
+      "label": "캠핑 의자 조사",
+      "text": "의자 위에는 모찌의 발자국이 선명하게 남아 있고, 장식이 엉킨 방향을 가리킨다냥."
     },
     {
       "id": "c4",
-      "label": "치즈의 앞치마",
-      "text": "치즈(B)의 앞치마 품에서 핑크색 물감 튜브와 츄르 냄새가 진동한다냥! 범인은 너다냥!"
+      "label": "우물가 방명록",
+      "text": "치즈는 사건 발생 시각인 오후 2시에 정확히 15m 떨어진 우물가에서 낮잠을 잤다냥."
     },
     {
       "id": "c5",
       "label": "CCTV 돌려보기",
-      "text": "CCTV를 보니 레오(A)는 핑크 발자국을 남겼지만, 낙서를 한 게 아니라 다른 애가 흘린 물감을 밟고 지나간 것뿐이었다냥!"
+      "text": "캠프장 관리인 아저씨의 카메라에 따르면 흰색 고양이가 신나게 장식을 흔들고 있었다냥."
     },
     {
       "id": "c6",
-      "label": "미용실 쓰레기통",
-      "text": "쓰레기통 안에는 빈 물감 통과 치즈(B)가 좋아하는 생선 뼈가 함께 버려져 있었다냥."
+      "label": "알러지 진단서",
+      "text": "까망이는 깃털 장식 알러지가 심해서 텐트 안쪽 깊숙한 곳에는 절대 못 들어간다냥."
     },
     {
       "id": "c7",
-      "label": "바닥 물감 분석",
-      "text": "낙서에 쓰인 물감 성분은 시중에 없는 고급 미용실 전용 핑크색으로, 평소 레오(A)는 이 물감을 쓰지 않는다냥."
+      "label": "발톱 상태 보기",
+      "text": "나비는 오전 11시에 발톱을 아주 짧게 깎아서, 굵은 끈을 묶거나 풀 수 없는 상태다냥."
     }
   ],
-  "answer": "EEkCBQQHG0RGEggUbxMeD1FEBxsTGRw7AENXEggUxqKWwY6BgODFm+vSSA3YgYLat4neuqIRh9Plm83DgoiOENiBldqUgdiCy0uN+96b/qXerbYWxo6iwa+FgODFm+vSFw8eEkFZQURGRF1fSVFDm+rvgpS2GHEfxrumDdmzxYf/0Eib/KHZlp7dnaXesIbayvdNUITKwMGvhBpyBNq4uRLc6c+LwOhXhbOj3KeywbWuDd6R94f4yIPnwMa5uNm9iR8SxpK5h/PFWClegqemENmGsd2svdiExkuK5eScxZXep6IWwKaFx4K5gM3Nm+LjScGomd6rtd2svd6p64fG8IPQ5Q1xc2ZgxpSODd+33ob0xEicxZHYgKLasLUSxoKugdjBUITQ6cawqNiGqRHYn7Ha1PuN7uyb9JkS24KrwKmywZKJS4DNxILEycCnmN6rmRHei6/awe6K4MGc4qXZu5YYDd2Hsd6T7ofB8YTr1caTrBLajo3ZhYra4OON5/ib7bES256Kx4Giwa+FS4Dj6ITvzceBkBLavoHZjbrb09uM9t2b/r0S3a+iwZGzwa+FS4Dj2ITq6Q3eiarai7kabxvb2+tBm9rjhbCK3Kyzxrq6xrmVSkkc"
+  "answer": "EEkCBQQHG0RGEggUbhMeD1FHBxsTGRw7AENXEggUwKaWwKWWR0uN7s2b4rDerYYWxrW6xp6GS4b85IPkzcaSlN6ysRHYmorZzOdBnNjPhbC2EN6+tRHeurTe/OOK+8yc6ogTEh4UXl5eWEZbBAVDSkqb0LXelroebBjZp6YSWl4MUIPH/w3eqoLdgY3YnbLe/PtBnPb/hbq62oGWARHZr6rZ0u9JMkGc47kS24KqwLeDwa+2S4fG14LF5Q3YibzauLUSxrO6h/blUIPQ5cGVuBLapakSwaW0h/fdm8HHRQ3Yib7diqzesIYaL0KK+vxXhbi+262awZayxpOuS4bk4IX90Q3epbrah4zeuqoSgMHaUILH+Ma5uNm9iR8SxrCqgNLlUILCxcG2rd6rtRHfqYre4M+N7ehXhLqF2oK+xpeexrimS4Dq2ITz9cGqsN6RrdqVoRLZ2/eM9tlXha6z3bGqxpCuDdmA/4f8yITq3Q3epbbdpqnesIYSgNv8nfD3hYqj27m+xrqWAxLY2duLxcVXhLCCEN+ylduBkRLe0++K1dxbSW5xZGQWwZevx4OCgdvhUILH6caUnN+0idq4uRLZwcONwORfKgTYgLIWxoOmwa+Kh/Xkm+P/gqaWERBL"
 }
