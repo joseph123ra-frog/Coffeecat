@@ -1,0 +1,70 @@
+{
+  "no": 51,
+  "date": "2026-12-25",
+  "title": "깨진 토분 사건",
+  "intro": "시골 외갓집 마루 끝에 놓여 있던 예쁜 토분이 바닥에 떨어져 산산조각 났다. 안에는 상추 모종이 나뒹굴고 있는데, 과연 누가 이런 걸까?",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "나비",
+      "fur": "주황",
+      "desc": "마루 밑을 좋아하는 겁쟁이"
+    },
+    {
+      "id": "B",
+      "name": "초코",
+      "fur": "갈색",
+      "desc": "먹보에다 털이 둥실한 녀석"
+    },
+    {
+      "id": "C",
+      "name": "호두",
+      "fur": "고등어",
+      "desc": "높은 곳을 좋아하는 장난꾸러기"
+    },
+    {
+      "id": "D",
+      "name": "루비",
+      "fur": "삼색",
+      "desc": "느긋하게 낮잠 자는 대장냥"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "할머니의 증언",
+      "text": "\"아까 호두가 화분 위로 폴짝 뛰어오르는 걸 봤지 야옹!\" 할머니가 마당에서 소리치셨다."
+    },
+    {
+      "id": "c2",
+      "label": "마당 흙길 확인",
+      "text": "초코는 짧은 다리 때문에 마루 위 높은 토분이 있는 곳까지 점프해서 올라가지 못한다."
+    },
+    {
+      "id": "c3",
+      "label": "창고 문 열어보기",
+      "text": "창고 안에는 마른 멸치 박스가 그대로 쌓여 있었다. 이번 사건과는 아무런 관련이 없다."
+    },
+    {
+      "id": "c4",
+      "label": "깨진 토분 살펴보기",
+      "text": "화분 파편 주변에 뾰족한 발톱 자국과 함께 얇은 고등어태생 털 한 가닥이 발견되었다."
+    },
+    {
+      "id": "c5",
+      "label": "마루 밑 조사",
+      "text": "\"나비는 오전 11시부터 마루 밑 그늘에서 한숨도 안 나오고 낮잠 잤다냥!\" 옆집 멍멍이가 증언했다."
+    },
+    {
+      "id": "c6",
+      "label": "빗자루 옆 검사",
+      "text": "빗자루에는 흙이 살짝 묻어 있으나, 평소 누구나 지나다니는 길이라 특별한 단서는 없다."
+    },
+    {
+      "id": "c7",
+      "label": "툇마루 기둥 검사",
+      "text": "기둥에 남은 발톱 자국은 깊고 뾰족하다. 루비는 늘 발톱을 뭉뚝하게 다듬어 이런 자국을 못 낸다."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbhMeD1FABxsTGRw7AENXEggUwa2OwaeiR0uK9vqb9K0S2oGFwaaiwbapS4HU3ILF1MCnqNmWidq5iRLf3NOK1+RXhaaW3LquwKe6xrmRgOjEUUpbS15dXEdCRF5cDwgXgOn5m9HzQWwb27iiDdqVpdmWw0uKwPlXhbi+25SaxoGmwa+BgdvhUITp4ceBkB4WwYW6wY+hQylIm+LjScGVl96rrRHZppbezceK0fRXhY2i3aayxpSODdmf0EuM5dxXhKuS24SywaaiDdm+1If89Eib4bUS3KWwwa2OxpuFR0uK08Cc0KkadBvdp6USxoKphu3QUIPdwcGkod6rmRHZpp7e9teN9PRXgoGG2oGWwKSbxrm9gODFXkib3aXejabdp6USwK+sh/blUIX75cCllN6PsRHZh5rZ4d6N7NScyLES3K+uwbqewa+xS4fi8ITQ6caVvBLajaHfubYVgN3pmtj3goyuEN6Wsd2rldmlwoDq+IP8zQMS2oCGwZGnwZK0h/fdm8nrScCqiNmnvRlxBN6o80uM9NCd2pES3aeWxpmKxrm9h/b5UIPdwMeAmdm9md2vmRLe2f+N7dCb9KkS2oK2xpeewLCAgODpm+PTSA9P"
+}
