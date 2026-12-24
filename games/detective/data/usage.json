@@ -368,6 +368,13 @@
       "title": "깨진 토분 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 52,
+      "date": "2026-12-26",
+      "title": "사라진 연어 포차 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -378,9 +385,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 63,
-        "input_tokens": 24987,
-        "output_tokens": 23709
+        "calls": 69,
+        "input_tokens": 27857,
+        "output_tokens": 26224
       }
     }
   }
