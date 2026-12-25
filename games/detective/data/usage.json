@@ -375,6 +375,13 @@
       "title": "사라진 연어 포차 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 53,
+      "date": "2026-12-27",
+      "title": "사라진 황금 멸치 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -385,9 +392,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 69,
-        "input_tokens": 27857,
-        "output_tokens": 26224
+        "calls": 72,
+        "input_tokens": 29120,
+        "output_tokens": 27402
       }
     }
   }

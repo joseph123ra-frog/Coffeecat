@@ -1,0 +1,70 @@
+{
+  "no": 53,
+  "date": "2026-12-27",
+  "title": "사라진 황금 멸치 사건",
+  "intro": "학교 과학실에서 동아리 부원들이 아끼던 황금 멸치 모형이 감쪽같이 사라졌습니다. 깝휘캣 탐정이 범인을 찾아나섭니다!",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "나비",
+      "fur": "주황",
+      "desc": "달리기 1등 체육돌"
+    },
+    {
+      "id": "B",
+      "name": "치즈",
+      "fur": "갈색",
+      "desc": "냄새에 민감한 고양이"
+    },
+    {
+      "id": "C",
+      "name": "망고",
+      "fur": "흰색",
+      "desc": "키가 제일 작은 꼬마"
+    },
+    {
+      "id": "D",
+      "name": "쿠키",
+      "fur": "고등어",
+      "desc": "높은 곳을 좋아하는 점퍼"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "휴지통 조사",
+      "text": "휴지통에는 아무것도 없었다냥."
+    },
+    {
+      "id": "c2",
+      "label": "CCTV 확인",
+      "text": "14시 정각에 A는 체육관에서 줄넘기를 하고 있었다냥."
+    },
+    {
+      "id": "c3",
+      "label": "과학실 장부",
+      "text": "B는 오후 내내 보건실에 있었고 털 알레르기로 과학실에 절대 못 온다냥."
+    },
+    {
+      "id": "c4",
+      "label": "선반 높이 측정",
+      "text": "황금 멸치는 200cm 높이에 있었다. C의 키는 30cm라 절대 닿지 않는다냥."
+    },
+    {
+      "id": "c5",
+      "label": "목격자 증언",
+      "text": "14시 5분에 D가 200cm 선반 위를 껑충 뛰어오르는 걸 봤다냥."
+    },
+    {
+      "id": "c6",
+      "label": "창가 털뭉치",
+      "text": "창가에 고등어 무늬 털뭉치가 떨어져 있었다냥."
+    },
+    {
+      "id": "c7",
+      "label": "바닥 발자국",
+      "text": "과학실 바닥에 B의 신발 모양 발자국이 남겨져 있어 의심스럽다냥!"
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUaRMeD1FCBxsTGRw7AENXEggUxrW6xp6DS4Dn4oTq3Q3errrau4Xeqa4XgdzZm8/7ScGSoN+iqdynmdmF74DByIP8zcaxlRMUARNBQl5CHwIOHkpNS2zZuqYWbnJme9mW90uNwtyb9YzYhLIWwaS+xpSbgNv1nPXDg52yEN6QsNqYqNmn84f3xEibybHeqYrdvZjZprrc4M9PUCqc47kS2oGKwKSrwbmTh/zxUITB9cGstd+jjRHepaoXh/znm+LjScGAhN6Rpd2vmd6Q64DG/Eic2bHerqLcmJwSxrmfh+/9UIPi5caeiN6hvRHfuoXd2+OK1sSd26ES26Kuxrumxr+HR0uN7dyc47kS2oKjwaS2wZW3gdvhUIP1wceKhBLaiqLYm7Db9utBnPbSgq+u3K+Cwaa6wbiCgODpm+PTRw1x27iiDdywidiH60tSQAsahbqiENmApduBkd+i30tTQFgUBA3etJLdnaneuqIXgODenM/3ScaYi9+jhNq5pdm8z0VBm8Leg5+b3KymwaiyDd+z04DM+YTO8Q3Zu5raqa3YnbIXgdvhm87bhK+W27iiDXXYnbIXhvLImtD/ScabiN6PtdqXkRLa8P+NyfRXgp+m3K+Owa+3xrm/gODFUUoK"
+}
