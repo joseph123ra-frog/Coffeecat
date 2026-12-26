@@ -1,0 +1,70 @@
+{
+  "no": 54,
+  "date": "2026-12-28",
+  "title": "세탁소 장식 엉망 사건",
+  "intro": "세탁소 마스코트 고양이들이 모여 만든 예쁜 폼폼 장식이 아침에 보니 완전히 망가져 있었다. 과연 누가 이 장식을 엉망으로 만든 범인일까?",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "모모",
+      "fur": "주황",
+      "desc": "낮잠을 사랑하는 느긋한 뚱보냥"
+    },
+    {
+      "id": "B",
+      "name": "나비",
+      "fur": "흰색",
+      "desc": "높은 곳을 좋아하는 점퍼냥"
+    },
+    {
+      "id": "C",
+      "name": "초코",
+      "fur": "검정",
+      "desc": "실뭉치를 굴리는 장난꾸러기냥"
+    },
+    {
+      "id": "D",
+      "name": "쿠키",
+      "fur": "갈색",
+      "desc": "반짝이는 걸 좋아하는 탐욕냥"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "주인 집사 증언",
+      "text": "\"새벽에 쿠키가 장식을 가지고 놀고 싶다고 계속 울었어요.\" 집사가 말했다."
+    },
+    {
+      "id": "c2",
+      "label": "바닥 발자국",
+      "text": "장식 주변에 남은 발자국 폭은 5센티미터였다. 작은 발을 가진 나비는 절대 남길 수 없는 크기다."
+    },
+    {
+      "id": "c3",
+      "label": "영수증 확인",
+      "text": "쿠키는 새벽 4시 반에 세탁소 문 앞 스크래쳐를 신나게 긁고 있었다고 한다."
+    },
+    {
+      "id": "c4",
+      "label": "세탁기 위 보기",
+      "text": "\"모모는 새벽 3시부터 6시까지 내내 세탁기 위에서 쿨쿨 자고 있었어냥!\" 강아지 몽이가 증언했다."
+    },
+    {
+      "id": "c5",
+      "label": "털뭉치 조사",
+      "text": "망가진 장식 틈에서 갈색 털 한 가닥이 발견되었다. 갈색 털을 가진 쿠키가 의심스럽다."
+    },
+    {
+      "id": "c6",
+      "label": "세탁 바구니 뒤",
+      "text": "초코의 자리 근처에서 수상한 장식 조각이 나와서 초코가 범인처럼 보이지만, 알리바이가 완벽하다."
+    },
+    {
+      "id": "c7",
+      "label": "CCTV 돌려보기",
+      "text": "새벽 4시 정각, 초코는 카운터 아래 박스 안에서 깊은 잠에 빠져 있었다."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUaRMeD1FNBxsTGRw7AENXEggUxoGqwZWlgdrRm8jThamuENiBldqVoRLU7fuN7exXgqGy2oGWDdqVvd6t84fG8EicxL3Zs5cXDx0QXl1UHh8IHwZVUw/Zmprdh5nZp6YYh+/Znev2g5WCEN6qqd2lvd6890uN7vid2o0S3Ky+waeGBXMYh8v9nPHPQAES27Cuxoi2xrisS4DR7ITp+ceHnRLbrJ3YlYLS2+tBm8/phYqyEN6jp92ukdmR20MjUITX9cGriBsaDd2Gpd6F/4Dr5Eib6qXZgo8WGd25sd6v+0uKwP2b44kS3Ke+waaiwbakS4f/4ILEyQ3errraurnZppYQKEuN0PSb8JUbHhLas5Tepq8YhuDpnP/nhamuENm0td2qhRLS2+ON8+FXhKmK2oGKDd2VvN66x4f86Eibz7DeporasY3ZjK4Yh9TBnerTg52yENmEud2vld6m74f89Eib/KES3LquDd2spdmzz0VDDQ=="
+}

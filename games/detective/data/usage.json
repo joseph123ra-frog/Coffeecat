@@ -382,6 +382,13 @@
       "title": "사라진 황금 멸치 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 54,
+      "date": "2026-12-28",
+      "title": "세탁소 장식 엉망 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -392,9 +399,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 72,
-        "input_tokens": 29120,
-        "output_tokens": 27402
+        "calls": 75,
+        "input_tokens": 30500,
+        "output_tokens": 28525
       }
     }
   }

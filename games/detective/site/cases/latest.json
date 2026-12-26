@@ -1,70 +1,70 @@
 {
-  "no": 52,
-  "date": "2026-12-26",
-  "title": "사라진 연어 포차 사건",
-  "intro": "조용한 도서관 창가 책상 위에 놓여있던 특별 간식 '연어 포차'가 감쪽같이 사라졌다냥! 범인은 누구일까?",
+  "no": 53,
+  "date": "2026-12-27",
+  "title": "사라진 황금 멸치 사건",
+  "intro": "학교 과학실에서 동아리 부원들이 아끼던 황금 멸치 모형이 감쪽같이 사라졌습니다. 깝휘캣 탐정이 범인을 찾아나섭니다!",
   "suspects": [
     {
       "id": "A",
       "name": "나비",
-      "fur": "삼색",
-      "desc": "낮잠을 아주 좋아하는 삼색이"
+      "fur": "주황",
+      "desc": "달리기 1등 체육돌"
     },
     {
       "id": "B",
       "name": "치즈",
-      "fur": "주황",
-      "desc": "점프를 전혀 못 하는 뚱뚱이"
+      "fur": "갈색",
+      "desc": "냄새에 민감한 고양이"
     },
     {
       "id": "C",
-      "name": "초코",
-      "fur": "검정",
-      "desc": "날렵하고 점프가 특기인 녀석"
+      "name": "망고",
+      "fur": "흰색",
+      "desc": "키가 제일 작은 꼬마"
     },
     {
       "id": "D",
-      "name": "콩이",
-      "fur": "흰색",
-      "desc": "도서관 열쇠를 잃어버린 아이"
+      "name": "쿠키",
+      "fur": "고등어",
+      "desc": "높은 곳을 좋아하는 점퍼"
     }
   ],
   "clues": [
     {
       "id": "c1",
-      "label": "치즈의 다이어트 일지",
-      "text": "치즈는 짧은 다리와 무거운 체중 때문에 10센티미터 이상 점프를 하지 못한다냥."
+      "label": "휴지통 조사",
+      "text": "휴지통에는 아무것도 없었다냥."
     },
     {
       "id": "c2",
-      "label": "책상 밑 간식 봉지",
-      "text": "창가 책상 밑에서 누군가 흘린 연어 냄새가 나는 털뭉치가 떨어져 있었다냥."
+      "label": "CCTV 확인",
+      "text": "14시 정각에 A는 체육관에서 줄넘기를 하고 있었다냥."
     },
     {
       "id": "c3",
-      "label": "사서선생님 증언",
-      "text": "도서관 창가 구역은 문이 잠겨있어 도서관 열쇠를 가진 자만 들어갈 수 있다냥."
+      "label": "과학실 장부",
+      "text": "B는 오후 내내 보건실에 있었고 털 알레르기로 과학실에 절대 못 온다냥."
     },
     {
       "id": "c4",
-      "label": "매점 방명록",
-      "text": "나비는 오후 1시부터 3시까지 1층 매점 의자에서 쿨쿨 낮잠을 자고 있었다냥."
+      "label": "선반 높이 측정",
+      "text": "황금 멸치는 200cm 높이에 있었다. C의 키는 30cm라 절대 닿지 않는다냥."
     },
     {
       "id": "c5",
-      "label": "CCTV 확인",
-      "text": "오후 2시, 범인은 2미터 높이의 창가 서가 위에서 연어 포차를 낚아채 달아났다냥!"
+      "label": "목격자 증언",
+      "text": "14시 5분에 D가 200cm 선반 위를 껑충 뛰어오르는 걸 봤다냥."
     },
     {
       "id": "c6",
-      "label": "콩이의 가방",
-      "text": "콩이는 어제 도서관 열쇠를 분실해 지난 사흘간 도서관 안으로 들어가지 못했다냥."
+      "label": "창가 털뭉치",
+      "text": "창가에 고등어 무늬 털뭉치가 떨어져 있었다냥."
     },
     {
       "id": "c7",
-      "label": "발자국 감식",
-      "text": "창가 서가 꼭대기에서 검은 털고양이의 발자국이 선명하게 발견되었다냥!"
+      "label": "바닥 발자국",
+      "text": "과학실 바닥에 B의 신발 모양 발자국이 남겨져 있어 의심스럽다냥!"
     }
   ],
-  "answer": "EEkCBQQHG0RGEggUbhMeD1FDBxsTGRw7AENXEggUwa2OwaehR0uK9vqb9K0S2oGFx4i+wZW2S4D6xEid26ES26GSwLeHxrCagODFm+vSSA3ep4Lau4USwL2ah9vJm+LjScGSpdmRvRHZiqna9eON5+Cc4onZs5dIDx0QXl1aHh8IHwZVUw/ZsqrdlLXZp6YWgMzFnMjnScaCmdmcqNqTsN6q14DA7Eib/KHZlp7dnaXesIbc2+tBnM7qgoe326KuwaeGDd6W94f4yIPn8ceBkB4WwYiqwZS+gOH1UIP8zcGvhN6gmdy4lRLa9teN1+ib8K0Sc3Fie9qXkRLb7d6M5dxXW8adiN+ynRHejaLb/++LwOhXgpu62oK2xruXwKeCS4fB7ITu0caimdm9pdq5iRwWh9bInPXDgqemEN6hmd21jdmT10uN7uub/5nZgrbdjZUSxr2yh+/9mtz3hbqiENmlid2kmdiG64fG8Eicw5bfpa4WwbOewbmSh/bVUIXu/MGviNmmtd2kmRLay/eN6dCc+YTZu7rdppUcDdmi24D8zITz9Q0A252OwLWCDdmw+Yf8xITg+cG2rBLajaHfubbb/stBnODvScGsuNiFjRHZorba7/eLxOhXhZuu3KyzwayGDdiG64Dr1YXi8cabgBLcn7HesLIWgNv9nPbng5if3K+yDdqwhdiO30uNxOCb1LnYgLIWxoOmwa+Oh/Xkm+P/gqaWHhBL"
+  "answer": "EEkCBQQHG0RGEggUaRMeD1FCBxsTGRw7AENXEggUxrW6xp6DS4Dn4oTq3Q3errrau4Xeqa4XgdzZm8/7ScGSoN+iqdynmdmF74DByIP8zcaxlRMUARNBQl5CHwIOHkpNS2zZuqYWbnJme9mW90uNwtyb9YzYhLIWwaS+xpSbgNv1nPXDg52yEN6QsNqYqNmn84f3xEibybHeqYrdvZjZprrc4M9PUCqc47kS2oGKwKSrwbmTh/zxUITB9cGstd+jjRHepaoXh/znm+LjScGAhN6Rpd2vmd6Q64DG/Eic2bHerqLcmJwSxrmfh+/9UIPi5caeiN6hvRHfuoXd2+OK1sSd26ES26Kuxrumxr+HR0uN7dyc47kS2oKjwaS2wZW3gdvhUIP1wceKhBLaiqLYm7Db9utBnPbSgq+u3K+Cwaa6wbiCgODpm+PTRw1x27iiDdywidiH60tSQAsahbqiENmApduBkd+i30tTQFgUBA3etJLdnaneuqIXgODenM/3ScaYi9+jhNq5pdm8z0VBm8Leg5+b3KymwaiyDd+z04DM+YTO8Q3Zu5raqa3YnbIXgdvhm87bhK+W27iiDXXYnbIXhvLImtD/ScabiN6PtdqXkRLa8P+NyfRXgp+m3K+Owa+3xrm/gODFUUoK"
 }
