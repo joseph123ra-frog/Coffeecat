@@ -1,0 +1,70 @@
+{
+  "no": 55,
+  "date": "2026-12-29",
+  "title": "카페 택배 상자 사건",
+  "intro": "오후 3시, 고양이 카페 카운터 위에 있던 택배 상자가 엉망으로 찢어져 있다. 안에 있던 캣닢 장난감이 모두 바닥에 나뒹굴고 있었다!",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "치즈",
+      "fur": "주황",
+      "desc": "낮잠을 좋아하는 뚱뚱보 치즈냥"
+    },
+    {
+      "id": "B",
+      "name": "모아",
+      "fur": "회색",
+      "desc": "호기심 많고 짧은 다리를 가진 냥"
+    },
+    {
+      "id": "C",
+      "name": "나비",
+      "fur": "삼색",
+      "desc": "간식이라면 사족을 못 쓰는 삼색이"
+    },
+    {
+      "id": "D",
+      "name": "루이",
+      "fur": "검정",
+      "desc": "새침데기 까만 털의 귀공자 냥"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "테라스 방명록",
+      "text": "집사 기록에 따르면 치즈는 오후 1시부터 3시까지 야외 테라스 해바라기 아래서 잠만 잤다냥."
+    },
+    {
+      "id": "c2",
+      "label": "카페 주인 증언",
+      "text": "주인공 나비가 캣닢을 꺼내달라고 매일 카운터 상자를 긁는 버릇이 있다고 한다냥."
+    },
+    {
+      "id": "c3",
+      "label": "선반 높이 측정",
+      "text": "카운터 선반은 바닥에서 높이 150cm에 있다. 모아의 키는 20cm라 절대 닿지 않는다냥."
+    },
+    {
+      "id": "c4",
+      "label": "찢어진 상자 조각",
+      "text": "상자 뜯긴 틈새에 삼색 고양이의 긴 털 한 올이 단단히 끼어 있었다냥."
+    },
+    {
+      "id": "c5",
+      "label": "발자국 성분 분석",
+      "text": "나비가 남긴 발자국은 진짜 발자국이 아니라, 모아가 흘린 핑크빛 츄르 가루였다냥!"
+    },
+    {
+      "id": "c6",
+      "label": "CCTV 돌려보기",
+      "text": "사건 시각에 나비가 상자 옆에서 삼색 발자국을 남기며 서성이는 모습이 찍혔다냥!"
+    },
+    {
+      "id": "c7",
+      "label": "루이의 진술",
+      "text": "루이는 종이 알레르기가 심해서 종이만 봐도 재채기를 한다. 오늘 재채기 소린 안 들렸다냥."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbhMeD1FMBxsTGRw7AENXEggUwayjx4u6SkuNysuc4o8S3aSTx4mCx4K5S4Dl+IPb3Q3Zu57akJXfuIbV7/dBmt/Pgoq+ENmqgt2kmdmL74DByITQ6Q3ZnaLdrpQTDx4bGAQNBRweBkMQChDbqL3ZsI7V4c+N5/hXhbO627+uDd2Ltd6f40MgWYP9/Q3epb7di53ZnabV9t+K0fRbScCwlNiGrRHes6PV9utBm8Lfhbi2GHAfxrumDQMMWwgMUITzycaCqN6hvRHZpo3VzOtBnP39hbi2EN6Wsd2rldmpwoDq+IP8zQMS25GewayGBXYQgOH1UITV7MGvhBLauL3ZjbrSzt+LyNid2a0S3Ky+waeGDdmL/4f8yITq3Q3epbbdpqjZprrS4M9PUCs0PXsS3LS7DdqwtdmA74f86Eic2bHerqLcmJzesLIZh9Plm83DSceCsNmVhd2qrd6e64DG/ERXha6z3KymwaaiDdm7w4f88Eib65Hes7sWwLWKx4GFS4bu+YTx5Q3Zgrbdi7besY7SyvdBm9vLScanvBLdn6XesIrV9utBnOrLha673K+CDdqwtdmA70MiWYTp7Ma5uNm9iRAQUA=="
+}
