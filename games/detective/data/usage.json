@@ -396,6 +396,13 @@
       "title": "카페 택배 상자 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 56,
+      "date": "2026-12-30",
+      "title": "부엌 장식 엉망 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -406,9 +413,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 78,
-        "input_tokens": 31907,
-        "output_tokens": 29812
+        "calls": 85,
+        "input_tokens": 35285,
+        "output_tokens": 33151
       }
     }
   }

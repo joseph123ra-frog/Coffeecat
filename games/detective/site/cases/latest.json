@@ -1,70 +1,70 @@
 {
-  "no": 54,
-  "date": "2026-12-28",
-  "title": "세탁소 장식 엉망 사건",
-  "intro": "세탁소 마스코트 고양이들이 모여 만든 예쁜 폼폼 장식이 아침에 보니 완전히 망가져 있었다. 과연 누가 이 장식을 엉망으로 만든 범인일까?",
+  "no": 55,
+  "date": "2026-12-29",
+  "title": "카페 택배 상자 사건",
+  "intro": "오후 3시, 고양이 카페 카운터 위에 있던 택배 상자가 엉망으로 찢어져 있다. 안에 있던 캣닢 장난감이 모두 바닥에 나뒹굴고 있었다!",
   "suspects": [
     {
       "id": "A",
-      "name": "모모",
+      "name": "치즈",
       "fur": "주황",
-      "desc": "낮잠을 사랑하는 느긋한 뚱보냥"
+      "desc": "낮잠을 좋아하는 뚱뚱보 치즈냥"
     },
     {
       "id": "B",
-      "name": "나비",
-      "fur": "흰색",
-      "desc": "높은 곳을 좋아하는 점퍼냥"
+      "name": "모아",
+      "fur": "회색",
+      "desc": "호기심 많고 짧은 다리를 가진 냥"
     },
     {
       "id": "C",
-      "name": "초코",
-      "fur": "검정",
-      "desc": "실뭉치를 굴리는 장난꾸러기냥"
+      "name": "나비",
+      "fur": "삼색",
+      "desc": "간식이라면 사족을 못 쓰는 삼색이"
     },
     {
       "id": "D",
-      "name": "쿠키",
-      "fur": "갈색",
-      "desc": "반짝이는 걸 좋아하는 탐욕냥"
+      "name": "루이",
+      "fur": "검정",
+      "desc": "새침데기 까만 털의 귀공자 냥"
     }
   ],
   "clues": [
     {
       "id": "c1",
-      "label": "주인 집사 증언",
-      "text": "\"새벽에 쿠키가 장식을 가지고 놀고 싶다고 계속 울었어요.\" 집사가 말했다."
+      "label": "테라스 방명록",
+      "text": "집사 기록에 따르면 치즈는 오후 1시부터 3시까지 야외 테라스 해바라기 아래서 잠만 잤다냥."
     },
     {
       "id": "c2",
-      "label": "바닥 발자국",
-      "text": "장식 주변에 남은 발자국 폭은 5센티미터였다. 작은 발을 가진 나비는 절대 남길 수 없는 크기다."
+      "label": "카페 주인 증언",
+      "text": "주인공 나비가 캣닢을 꺼내달라고 매일 카운터 상자를 긁는 버릇이 있다고 한다냥."
     },
     {
       "id": "c3",
-      "label": "영수증 확인",
-      "text": "쿠키는 새벽 4시 반에 세탁소 문 앞 스크래쳐를 신나게 긁고 있었다고 한다."
+      "label": "선반 높이 측정",
+      "text": "카운터 선반은 바닥에서 높이 150cm에 있다. 모아의 키는 20cm라 절대 닿지 않는다냥."
     },
     {
       "id": "c4",
-      "label": "세탁기 위 보기",
-      "text": "\"모모는 새벽 3시부터 6시까지 내내 세탁기 위에서 쿨쿨 자고 있었어냥!\" 강아지 몽이가 증언했다."
+      "label": "찢어진 상자 조각",
+      "text": "상자 뜯긴 틈새에 삼색 고양이의 긴 털 한 올이 단단히 끼어 있었다냥."
     },
     {
       "id": "c5",
-      "label": "털뭉치 조사",
-      "text": "망가진 장식 틈에서 갈색 털 한 가닥이 발견되었다. 갈색 털을 가진 쿠키가 의심스럽다."
+      "label": "발자국 성분 분석",
+      "text": "나비가 남긴 발자국은 진짜 발자국이 아니라, 모아가 흘린 핑크빛 츄르 가루였다냥!"
     },
     {
       "id": "c6",
-      "label": "세탁 바구니 뒤",
-      "text": "초코의 자리 근처에서 수상한 장식 조각이 나와서 초코가 범인처럼 보이지만, 알리바이가 완벽하다."
+      "label": "CCTV 돌려보기",
+      "text": "사건 시각에 나비가 상자 옆에서 삼색 발자국을 남기며 서성이는 모습이 찍혔다냥!"
     },
     {
       "id": "c7",
-      "label": "CCTV 돌려보기",
-      "text": "새벽 4시 정각, 초코는 카운터 아래 박스 안에서 깊은 잠에 빠져 있었다."
+      "label": "루이의 진술",
+      "text": "루이는 종이 알레르기가 심해서 종이만 봐도 재채기를 한다. 오늘 재채기 소린 안 들렸다냥."
     }
   ],
-  "answer": "EEkCBQQHG0RGEggUaRMeD1FNBxsTGRw7AENXEggUxoGqwZWlgdrRm8jThamuENiBldqVoRLU7fuN7exXgqGy2oGWDdqVvd6t84fG8EicxL3Zs5cXDx0QXl1UHh8IHwZVUw/Zmprdh5nZp6YYh+/Znev2g5WCEN6qqd2lvd6890uN7vid2o0S3Ky+waeGBXMYh8v9nPHPQAES27Cuxoi2xrisS4DR7ITp+ceHnRLbrJ3YlYLS2+tBm8/phYqyEN6jp92ukdmR20MjUITX9cGriBsaDd2Gpd6F/4Dr5Eib6qXZgo8WGd25sd6v+0uKwP2b44kS3Ke+waaiwbakS4f/4ILEyQ3errraurnZppYQKEuN0PSb8JUbHhLas5Tepq8YhuDpnP/nhamuENm0td2qhRLS2+ON8+FXhKmK2oGKDd2VvN66x4f86Eibz7DeporasY3ZjK4Yh9TBnerTg52yENmEud2vld6m74f89Eib/KES3LquDd2spdmzz0VDDQ=="
+  "answer": "EEkCBQQHG0RGEggUbhMeD1FMBxsTGRw7AENXEggUwayjx4u6SkuNysuc4o8S3aSTx4mCx4K5S4Dl+IPb3Q3Zu57akJXfuIbV7/dBmt/Pgoq+ENmqgt2kmdmL74DByITQ6Q3ZnaLdrpQTDx4bGAQNBRweBkMQChDbqL3ZsI7V4c+N5/hXhbO627+uDd2Ltd6f40MgWYP9/Q3epb7di53ZnabV9t+K0fRbScCwlNiGrRHes6PV9utBm8Lfhbi2GHAfxrumDQMMWwgMUITzycaCqN6hvRHZpo3VzOtBnP39hbi2EN6Wsd2rldmpwoDq+IP8zQMS25GewayGBXYQgOH1UITV7MGvhBLauL3ZjbrSzt+LyNid2a0S3Ky+waeGDdmL/4f8yITq3Q3epbbdpqjZprrS4M9PUCs0PXsS3LS7DdqwtdmA74f86Eic2bHerqLcmJzesLIZh9Plm83DSceCsNmVhd2qrd6e64DG/ERXha6z3KymwaaiDdm7w4f88Eib65Hes7sWwLWKx4GFS4bu+YTx5Q3Zgrbdi7besY7SyvdBm9vLScanvBLdn6XesIrV9utBnOrLha673K+CDdqwtdmA70MiWYTp7Ma5uNm9iRAQUA=="
 }

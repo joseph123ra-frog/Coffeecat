@@ -1,0 +1,70 @@
+{
+  "no": 56,
+  "date": "2026-12-30",
+  "title": "부엌 장식 엉망 사건",
+  "intro": "할머니가 아끼시던 부엌 찬장의 도자기 장식이 와르르 무너져 내렸다! 범인은 과연 누구일까?",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "모모",
+      "fur": "주황",
+      "desc": "잠꾸러기 주황이냥"
+    },
+    {
+      "id": "B",
+      "name": "나비",
+      "fur": "흰색",
+      "desc": "발걸음이 가벼운 나비냥"
+    },
+    {
+      "id": "C",
+      "name": "치즈",
+      "fur": "갈색",
+      "desc": "간식 탐정 치즈냥"
+    },
+    {
+      "id": "D",
+      "name": "구름",
+      "fur": "회색",
+      "desc": "겁이 많은 구름이냥"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "발자국 대조하기",
+      "text": "현장에 남은 발바닥 자국은 아주 작고 동글동글하다. 발바닥이 큰 나비의 것이 아니었다."
+    },
+    {
+      "id": "c2",
+      "label": "찬장 위 살펴보기",
+      "text": "장식장은 바닥에서 정확히 1.5미터 높이에 있다. 다리가 짧은 구름이는 이 높이까지 절대 뛸 수 없다."
+    },
+    {
+      "id": "c3",
+      "label": "냉장고 메모 보기",
+      "text": "나비는 오후 내내 마당에 나가 나비를 쫓고 있었다고 이웃 강아지가 확인해 주었다."
+    },
+    {
+      "id": "c4",
+      "label": "바닥의 털뭉치",
+      "text": "장식장 밑에서 갈색 털과 흰색 털이 발견되었다. 털 색깔만 보면 나비나 치즈가 의심된다."
+    },
+    {
+      "id": "c5",
+      "label": "쓰레기통 뒤지기",
+      "text": "쓰레기통 안에서 장식을 건드릴 때 쓴 깃털 장난감이 발견되었는데, 평소 치즈가 가장 좋아하는 물건이다."
+    },
+    {
+      "id": "c6",
+      "label": "거실 시계 보기",
+      "text": "모모는 오후 2시부터 4시까지 거실 카펫 위에서 쿨쿨 자고 있었다고 집사가 증언했다."
+    },
+    {
+      "id": "c7",
+      "label": "CCTV 돌려보기",
+      "text": "오후 3시 정각에 갈색 털을 가진 고양이가 찬장 위로 껑충 뛰어올라 장식을 건드리는 모습이 찍혔다."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbhMeD1BFBxsTGRw7AENXEggUwaSlARPa0uiM9NBXhbOX27Cqx4GiwaSgS4Dl+IPb3Q3el6PaiaDfu7vb6fNBm9vDgqaW27GTDBMeD0BfBx4VGQcZSxcQ25iexpuaxrmkS4f51IXs7Q0ATgbapq0Swaa8gM3Nm9jjhbCG25OqDd2Ssd+p04Dx6ILEyQES27Cuxoi2xrmkS4DG+IP80MGloBLas7neurvc99eK2dhXgp2u24KixrqXDd6xx4HZwILH6Q3Zu57dsI3eqa8Qh8v9nPHPgr2u27mSAxHYmJ/bze+N7dyc47kSARwDxp6KwLeAS4Dn4oTq3cGloBLdtokSwbuoS4f29oTh3Q3ekK7atInZva/b4M9PUIPj2cavjN6ysRFxbmdmh/zxUILH4cGxuRLbqYnZjK8Qh9vsnfb/g56SENiPrty2lRPc9c6K8vSd2b3erbYWwaKGDd+J84fH+ILH6Q3ZgqbasInesIfb4M9AUhU="
+}
