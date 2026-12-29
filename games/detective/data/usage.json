@@ -403,6 +403,13 @@
       "title": "부엌 장식 엉망 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 57,
+      "date": "2026-12-31",
+      "title": "캠핑장 텐트 장식 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -413,9 +420,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 85,
-        "input_tokens": 35285,
-        "output_tokens": 33151
+        "calls": 88,
+        "input_tokens": 36691,
+        "output_tokens": 34369
       }
     }
   }

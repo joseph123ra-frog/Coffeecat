@@ -1,0 +1,70 @@
+{
+  "no": 57,
+  "date": "2026-12-31",
+  "title": "캠핑장 텐트 장식 사건",
+  "intro": "캠핑장 텐트 안에서 예쁘게 매달아 둔 반짝이 장식이 바닥에 떨어지고 엉망이 되었다! 깝휘캣 탐정이 범인을 찾아낸다.",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "초코",
+      "fur": "주황",
+      "desc": "높은 곳을 싫어하는 겁쟁이"
+    },
+    {
+      "id": "B",
+      "name": "미니",
+      "fur": "턱시도",
+      "desc": "반짝이는 걸 아주 좋아하는 고양이"
+    },
+    {
+      "id": "C",
+      "name": "라떼",
+      "fur": "흰색",
+      "desc": "오후 2시엔 항상 낮잠을 자는 뚱냥이"
+    },
+    {
+      "id": "D",
+      "name": "마루",
+      "fur": "고등어",
+      "desc": "발톱이 짧아서 밧줄을 못 타는 고양이"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "텐트 천장 확인",
+      "text": "천장 근처의 끈에 주황색 털이 살짝 걸려 있어 초코가 의심스럽게 보이지만, 초코의 알리바이가 확실하다."
+    },
+    {
+      "id": "c2",
+      "label": "바닥의 털뭉치",
+      "text": "장식 아래에 턱시도 무늬의 검고 흰 털뭉치가 떨어져 있었다."
+    },
+    {
+      "id": "c3",
+      "label": "캠핑장 방명록",
+      "text": "마루는 발톱이 너무 짧아서 높은 곳에 올라갈 수 없다고 주인 집사가 기록해 두었다."
+    },
+    {
+      "id": "c4",
+      "label": "미니의 일기장",
+      "text": "미니의 일기에 \"오늘 오후 2시 반, 반짝이 장식이 너무 예뻐서 만져봤다냥\"고 적혀 있었다."
+    },
+    {
+      "id": "c5",
+      "label": "라떼 심문",
+      "text": "라떼는 \"오후 2시부터 3시까지 내내 침낭 속에서 쿨쿨 자고 있었어냥\"이라며 억울해했다."
+    },
+    {
+      "id": "c6",
+      "label": "텐트 기둥 조사",
+      "text": "기둥 높이 180cm 위에 매달려 있던 장식이 엉망이 되었다. 발톱 자국이 남아 있다."
+    },
+    {
+      "id": "c7",
+      "label": "초코의 증언",
+      "text": "초코는 \"사건 발생 시각인 오후 2시에 캠핑장 밖 강가에서 산책 중이었어냥\"이라고 말했다."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggUbxMeD1BEBxsTGRw7AENXEggUxoGqwZSsh/bVmtj3Sca2uNmamRHetbva0PuN9PRXg5qK25W6DdqVod+R04DT9IPX0ca5lNm1iBAQARFCBAcUBAEYBw8IEt6Cpd2PuRtwQoDr5Eid2bjYgLIWwbOCwYK0S4f0/IPRxcaCpN6rmdqTsR8RgPbdm/7LQW4b27iiDd2Lhdizxof24ITz9Q3Zspzas5HesLcRh/XxnOzrScGSrN6vldqihNi644Dq1EZXgoq625GeBXUbxrmlS4DR7IXx2MGvhBLaipbeuLcRWlNREwVXgqug3K+CwaaiDdmB40uN+PBXhbq03LiDxrq6xriVRUuNwvSb94jeraoWwZKOwKqYS4blyITq6Q3fp4XcnbnZi5/a4f9Bm+Pfhamu3K+CxrOqDd+F44fc5ITq8Q3epb7di53Znafd9t+K0fRXgpuy3JKjxqGbxri5gODFXkid253YhZ8WwLWDwbitgOTlUIXz0cafud6Ptd2rrRPaxNOK++Cb9LUS3K+Kx4mCxpaNS4bnxYXi3Q3ZgqbasInesLMRgMTZm+P/QW8b25OqDdyruN+R/oDx2YP84ca5lBMUUA=="
+}
