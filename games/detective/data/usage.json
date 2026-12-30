@@ -410,6 +410,13 @@
       "title": "캠핑장 텐트 장식 사건",
       "source": "ai",
       "usd": 0
+    },
+    {
+      "no": 58,
+      "date": "2027-01-01",
+      "title": "사라진 크림빵 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -420,9 +427,9 @@
         "output_tokens": 27138
       },
       "2026-12": {
-        "calls": 88,
-        "input_tokens": 36691,
-        "output_tokens": 34369
+        "calls": 91,
+        "input_tokens": 38142,
+        "output_tokens": 35576
       }
     }
   }

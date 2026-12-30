@@ -1,70 +1,70 @@
 {
-  "no": 56,
-  "date": "2026-12-30",
-  "title": "부엌 장식 엉망 사건",
-  "intro": "할머니가 아끼시던 부엌 찬장의 도자기 장식이 와르르 무너져 내렸다! 범인은 과연 누구일까?",
+  "no": 57,
+  "date": "2026-12-31",
+  "title": "캠핑장 텐트 장식 사건",
+  "intro": "캠핑장 텐트 안에서 예쁘게 매달아 둔 반짝이 장식이 바닥에 떨어지고 엉망이 되었다! 깝휘캣 탐정이 범인을 찾아낸다.",
   "suspects": [
     {
       "id": "A",
-      "name": "모모",
+      "name": "초코",
       "fur": "주황",
-      "desc": "잠꾸러기 주황이냥"
+      "desc": "높은 곳을 싫어하는 겁쟁이"
     },
     {
       "id": "B",
-      "name": "나비",
-      "fur": "흰색",
-      "desc": "발걸음이 가벼운 나비냥"
+      "name": "미니",
+      "fur": "턱시도",
+      "desc": "반짝이는 걸 아주 좋아하는 고양이"
     },
     {
       "id": "C",
-      "name": "치즈",
-      "fur": "갈색",
-      "desc": "간식 탐정 치즈냥"
+      "name": "라떼",
+      "fur": "흰색",
+      "desc": "오후 2시엔 항상 낮잠을 자는 뚱냥이"
     },
     {
       "id": "D",
-      "name": "구름",
-      "fur": "회색",
-      "desc": "겁이 많은 구름이냥"
+      "name": "마루",
+      "fur": "고등어",
+      "desc": "발톱이 짧아서 밧줄을 못 타는 고양이"
     }
   ],
   "clues": [
     {
       "id": "c1",
-      "label": "발자국 대조하기",
-      "text": "현장에 남은 발바닥 자국은 아주 작고 동글동글하다. 발바닥이 큰 나비의 것이 아니었다."
+      "label": "텐트 천장 확인",
+      "text": "천장 근처의 끈에 주황색 털이 살짝 걸려 있어 초코가 의심스럽게 보이지만, 초코의 알리바이가 확실하다."
     },
     {
       "id": "c2",
-      "label": "찬장 위 살펴보기",
-      "text": "장식장은 바닥에서 정확히 1.5미터 높이에 있다. 다리가 짧은 구름이는 이 높이까지 절대 뛸 수 없다."
+      "label": "바닥의 털뭉치",
+      "text": "장식 아래에 턱시도 무늬의 검고 흰 털뭉치가 떨어져 있었다."
     },
     {
       "id": "c3",
-      "label": "냉장고 메모 보기",
-      "text": "나비는 오후 내내 마당에 나가 나비를 쫓고 있었다고 이웃 강아지가 확인해 주었다."
+      "label": "캠핑장 방명록",
+      "text": "마루는 발톱이 너무 짧아서 높은 곳에 올라갈 수 없다고 주인 집사가 기록해 두었다."
     },
     {
       "id": "c4",
-      "label": "바닥의 털뭉치",
-      "text": "장식장 밑에서 갈색 털과 흰색 털이 발견되었다. 털 색깔만 보면 나비나 치즈가 의심된다."
+      "label": "미니의 일기장",
+      "text": "미니의 일기에 \"오늘 오후 2시 반, 반짝이 장식이 너무 예뻐서 만져봤다냥\"고 적혀 있었다."
     },
     {
       "id": "c5",
-      "label": "쓰레기통 뒤지기",
-      "text": "쓰레기통 안에서 장식을 건드릴 때 쓴 깃털 장난감이 발견되었는데, 평소 치즈가 가장 좋아하는 물건이다."
+      "label": "라떼 심문",
+      "text": "라떼는 \"오후 2시부터 3시까지 내내 침낭 속에서 쿨쿨 자고 있었어냥\"이라며 억울해했다."
     },
     {
       "id": "c6",
-      "label": "거실 시계 보기",
-      "text": "모모는 오후 2시부터 4시까지 거실 카펫 위에서 쿨쿨 자고 있었다고 집사가 증언했다."
+      "label": "텐트 기둥 조사",
+      "text": "기둥 높이 180cm 위에 매달려 있던 장식이 엉망이 되었다. 발톱 자국이 남아 있다."
     },
     {
       "id": "c7",
-      "label": "CCTV 돌려보기",
-      "text": "오후 3시 정각에 갈색 털을 가진 고양이가 찬장 위로 껑충 뛰어올라 장식을 건드리는 모습이 찍혔다."
+      "label": "초코의 증언",
+      "text": "초코는 \"사건 발생 시각인 오후 2시에 캠핑장 밖 강가에서 산책 중이었어냥\"이라고 말했다."
     }
   ],
-  "answer": "EEkCBQQHG0RGEggUbhMeD1BFBxsTGRw7AENXEggUwaSlARPa0uiM9NBXhbOX27Cqx4GiwaSgS4Dl+IPb3Q3el6PaiaDfu7vb6fNBm9vDgqaW27GTDBMeD0BfBx4VGQcZSxcQ25iexpuaxrmkS4f51IXs7Q0ATgbapq0Swaa8gM3Nm9jjhbCG25OqDd2Ssd+p04Dx6ILEyQES27Cuxoi2xrmkS4DG+IP80MGloBLas7neurvc99eK2dhXgp2u24KixrqXDd6xx4HZwILH6Q3Zu57dsI3eqa8Qh8v9nPHPgr2u27mSAxHYmJ/bze+N7dyc47kSARwDxp6KwLeAS4Dn4oTq3cGloBLdtokSwbuoS4f29oTh3Q3ekK7atInZva/b4M9PUIPj2cavjN6ysRFxbmdmh/zxUILH4cGxuRLbqYnZjK8Qh9vsnfb/g56SENiPrty2lRPc9c6K8vSd2b3erbYWwaKGDd+J84fH+ILH6Q3ZgqbasInesIfb4M9AUhU="
+  "answer": "EEkCBQQHG0RGEggUbxMeD1BEBxsTGRw7AENXEggUxoGqwZSsh/bVmtj3Sca2uNmamRHetbva0PuN9PRXg5qK25W6DdqVod+R04DT9IPX0ca5lNm1iBAQARFCBAcUBAEYBw8IEt6Cpd2PuRtwQoDr5Eid2bjYgLIWwbOCwYK0S4f0/IPRxcaCpN6rmdqTsR8RgPbdm/7LQW4b27iiDd2Lhdizxof24ITz9Q3Zspzas5HesLcRh/XxnOzrScGSrN6vldqihNi644Dq1EZXgoq625GeBXUbxrmlS4DR7IXx2MGvhBLaipbeuLcRWlNREwVXgqug3K+CwaaiDdmB40uN+PBXhbq03LiDxrq6xriVRUuNwvSb94jeraoWwZKOwKqYS4blyITq6Q3fp4XcnbnZi5/a4f9Bm+Pfhamu3K+CxrOqDd+F44fc5ITq8Q3epb7di53Znafd9t+K0fRXgpuy3JKjxqGbxri5gODFXkid253YhZ8WwLWDwbitgOTlUIXz0cafud6Ptd2rrRPaxNOK++Cb9LUS3K+Kx4mCxpaNS4bnxYXi3Q3ZgqbasInesLMRgMTZm+P/QW8b25OqDdyruN+R/oDx2YP84ca5lBMUUA=="
 }
