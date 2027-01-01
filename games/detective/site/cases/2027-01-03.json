@@ -1,0 +1,70 @@
+{
+  "no": 60,
+  "date": "2027-01-03",
+  "title": "옮겨진 물조리개 사건",
+  "intro": "꽃집 온실에서 바닥에 있던 물조리개가 2미터 높이의 선반 위로 옮겨져 있었다냥! 어떤 고양이가 온실을 어지럽힌 걸까?",
+  "suspects": [
+    {
+      "id": "A",
+      "name": "나비",
+      "fur": "주황",
+      "desc": "낮잠을 좋아하는 뚱뚱이"
+    },
+    {
+      "id": "B",
+      "name": "초코",
+      "fur": "검정",
+      "desc": "높은 곳을 싫어하는 고양이"
+    },
+    {
+      "id": "C",
+      "name": "치즈",
+      "fur": "갈색",
+      "desc": "점프가 특기인 장난꾸러기"
+    },
+    {
+      "id": "D",
+      "name": "별이",
+      "fur": "흰색",
+      "desc": "온실 구경이 처음인 순둥이"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "label": "C의 증언",
+      "text": "치즈는 \"나는 오전 10시에 선반 위로 점프해서 물조리개를 구경했어!\"라고 말했다냥."
+    },
+    {
+      "id": "c2",
+      "label": "선반 먼지",
+      "text": "2미터 선반 위의 먼지에는 갈색 털 한 가닥과 선명한 발톱 자국이 남아 있었다냥."
+    },
+    {
+      "id": "c3",
+      "label": "발자국 조사",
+      "text": "선반 위 물조리개 손잡이에서 갈색 털과 함께 고양이 발자국이 발견되었다냥."
+    },
+    {
+      "id": "c4",
+      "label": "B의 신체 조건",
+      "text": "초코는 \"나는 다리가 짧아서 2미터 선반 위로 절대 못 올라가요\"라고 말했다냥."
+    },
+    {
+      "id": "c5",
+      "label": "D의 목격담",
+      "text": "별이는 \"오전 10시 내내 출입문 앞에서 밖을 구경만 했어요\"라고 말했다냥."
+    },
+    {
+      "id": "c6",
+      "label": "A의 알리바이",
+      "text": "나비는 \"오전 10시 정각에 카운터 의자 위에서 쿨쿨 자고 있었어요\"라고 증언했다냥."
+    },
+    {
+      "id": "c7",
+      "label": "바닥 CCTV",
+      "text": "CCTV에 오전 9시 50분 검은 털을 가진 고양이가 선반 아래를 서성이는 모습이 찍혔다냥."
+    }
+  ],
+  "answer": "EEkCBQQHG0RGEggVbhIdD1NGBxsTGRw7AENXEggVwayNwaWkR0uK3NSbyJ3Zlp7dnawRx4Wfgdncnf3vgqaWENmkidyNndu4z4Di1UlVRQ9BX15CWVleQxIJSYDj6IPO7QVzGdm9uRDappjf7/dBQ4Tq8Q3epb7ci5zanaTf9t+K0fRbScGGuN6KuRhzBNu5/0uK+8Cb7bESBN6qtRDdppDf2d9BnMnHg5yG3K6LxpGtARDY2O+N7dxfLQTZuqYXxruZwbSvS16N7fBXgoeb2oCexruFwayPgMr9UIPF/cGviN6gvdy1sRDfy/eN6dCc+YTZu7rcppQfDdu4w4fl7EhBhbCyEN6DpdyMuduW10uN7fCb4oHfpardn7wRxpe/gPj9m+LjScawqt68sRDappjf7/eN7dybzq3Zl74XwYS5wY2ngOH1UITzycaCqN6gvRDdtZzY9teLwOibzq0S25iMwKWYxru7gODFXkid2aXes7sXwLSJx4OPS4DR7ITp+ceHnd6qmRDar6jf88NBm+PfhamuEAMbDQfbnowTgNjZnPXPhbCqEN6pvduBnNyu00uK+8Cb7bESAtmSkRDdj7Xe/sKM5fCcwJkS24Cjwa2Jwa2zS4fY6ITR4QVxGd6pqNu6pdu4z0pDDQ=="
+}

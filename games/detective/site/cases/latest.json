@@ -1,70 +1,70 @@
 {
-  "no": 58,
-  "date": "2027-01-01",
-  "title": "사라진 크림빵 사건",
-  "intro": "아침 9시, 빵집 진열대에 방금 구운 생크림빵이 사라졌다! 갓 구운 빵 냄새를 쫓아 깝휘캣 탐정이 출동한다.",
+  "no": 59,
+  "date": "2027-01-02",
+  "title": "옮겨진 책갈피 사건",
+  "intro": "도서관 창가의 책갈피 5장이 쿠션 아래로 옮겨졌다. 오후 2시에는 책상 위에 있었고, 2시 10분에 자리를 지키던 사서가 발견했다. 그 사이 도서관에 있던 고양이는 네 마리뿐이다.",
   "suspects": [
     {
       "id": "A",
       "name": "나비",
       "fur": "삼색",
-      "desc": "낮잠을 사랑하는 삼색이"
+      "desc": "반짝이는 물건을 모으는 고양이"
     },
     {
       "id": "B",
-      "name": "치즈",
-      "fur": "주황",
-      "desc": "생크림을 너무 좋아하는 주황이"
+      "name": "후추",
+      "fur": "턱시도",
+      "desc": "쿠션을 좋아하는 낮잠 대장"
     },
     {
       "id": "C",
-      "name": "까망",
-      "fur": "검정",
-      "desc": "날렵한 발걸음의 꼬마 고양이"
+      "name": "감자",
+      "fur": "갈색",
+      "desc": "사서와 함께 일하는 고양이"
     },
     {
       "id": "D",
-      "name": "뭉치",
-      "fur": "회색",
-      "desc": "키가 제일 큰 회색 고양이"
+      "name": "은비",
+      "fur": "고등어",
+      "desc": "창가에서 새를 구경하는 고양이"
     }
   ],
   "clues": [
     {
       "id": "c1",
-      "label": "쓰레기통",
-      "text": "\"쓰레기통에서 생크림 포장지가 나왔어냥. 주황색 털도 함께 있지롱!\""
+      "label": "휴게실 확인",
+      "text": "후추는 1시 55분에 잠긴 휴게실에 들어갔다. 사서가 2시 15분에 열어 줄 때까지 방 안 영상에 계속 찍혔다."
     },
     {
       "id": "c2",
-      "label": "목격자앵무새",
-      "text": "\"주황색 털을 가진 고양이가 빵을 물고 갔어냥!\" 뭉치(D)는 회색 털이라 범인이 아니다."
+      "label": "나비에게 묻기",
+      "text": "나비가 빈 수집 상자를 꼭 안고 있다. “상자가 비면 허전하다냥. 책갈피가 예뻐서 구경은 했다냥.”"
     },
     {
       "id": "c3",
-      "label": "창고구석",
-      "text": "\"까망이(C)는 아침 내내 창고에서 장난감을 가지고 놀았어냥.\""
+      "label": "반납대 기록",
+      "text": "사서는 2시부터 2시 10분까지 감자를 안고 반납대에 있었다. 두 마리가 함께 찍힌 연속 영상에도 감자는 한 번도 내려가지 않는다."
     },
     {
       "id": "c4",
-      "label": "카운터알바",
-      "text": "\"오전 8시 50분 정확히 나비(A)는 카운터 옆에서 낮잠을 자고 있었어냥.\""
+      "label": "쿠션 뒤지기",
+      "text": "쿠션 아래에서 책갈피 5장과 빈 수집 상자 뚜껑이 나왔다. 뚜껑에는 새로 묻은 금색 종이 가루가 있다."
     },
     {
       "id": "c5",
-      "label": "진열대CCTV",
-      "text": "\"오전 8시 50분, 범인은 꼬리에 하얀 털이 없었어냥!\" 꼬리에 하얀 털이 있는 나비(A)는 범인이 아니다."
+      "label": "책상 살펴보기",
+      "text": "책상에서 쿠션까지 책갈피와 같은 금색 종이 조각 3개가 이어진다. 쿠션 옆에는 턱시도 무늬 인형이 놓여 있다."
     },
     {
       "id": "c6",
-      "label": "발자국분석",
-      "text": "\"빵 주변의 발자국은 길이 5센티미터야냥!\" 꼬마 고양이 까망(C)의 발자국은 3센티미터이므로 범인이 아니다."
+      "label": "인형 확인",
+      "text": "턱시도 인형은 사서가 1시부터 쿠션 옆에 둔 것이다. 인형 주변 종이 조각에도 금색 가루가 묻어 있다."
     },
     {
       "id": "c7",
-      "label": "진열대높이",
-      "text": "\"생크림빵은 바닥에서 30센티미터 높이에 있었어냥!\" 키가 80센티미터인 뭉치(D)는 너무 커서 헷갈리게 보이지만 다른 단서가 있다."
+      "label": "창가 영상",
+      "text": "2시부터 2시 10분까지 찍힌 연속 영상에서 은비는 잠긴 투명 새 구경방 안에 있다. 문은 사서가 2시 11분에 열어 주었다."
     }
   ],
-  "answer": "EEkCBQQHG0RGEggVbxIdD1NEBxsTGRw7AENXEggVwbOswLGdgM3dnPXDSca2uNmbmRDappzd1s+M5dyb7bES2oWPxpe9z7CXS4Dy1ITL2ca5lNm0iBETARJCBAcUBAEYBw8IEtm1tduIqRhwQoDr5Eg0Knlk3Ku3DdyImdyr34blwEib/KHZgKYXwZaswaaJh/fdm8nrScGSrN6ulduhtdqCy0dBmtH7goqvGHEewa2xDduB94f/4ILCxA3fsZ7dlYDdtLARh9vcmtvXScaYmdiFhNu6mdyt14DA7EibybHeqYrcvajahIAdS4DM+YTO8QV2Gdm9uRDduIXax9+N8+BXgoeb2oCexruFwaehh+/9UIXz0Q3es7vbsIQRxrudgPbdUITX9cGriNmnhNu6pdu6z0VBm8X+hZSq2oK3Dd2zidqB60uNy8yb7bES3aWAx4C5xpadgdntUIXi8cGVsNmQoRDdppTdy/dBm9rjhbCK3K+3DdySkd2owofi+Uia7ZXerbYXx4CxwZe1S4fY6ITR4QVwGd6pqNu6pdu6z0pDDQ=="
+  "answer": "EEkCBQQHG0RGEggVbBIdD1NHBxsTGRw7AENXEggVwbOwwa6ih/zxUIP83cGujNmXidu6iRDe1MuN9fCb9JkS27+jDd2glNy5y4b0xITz9Q3YgYLdlYARxpqah/75m+PTgq6XERAbD0NeQUVGAgQPUlJVhLa23ISjxrqlDdysy4HZxEia9ZnYgr7bppQdDdqC+4f/4IP9/Q3esp7bqazdsKgShvnpXEib9K3Zibbcp6QRwa6SgdPVUIT04Q3YhZ7dn43anZne/PtBQoT89caEsN+znRADwbuuS1pRm97zg5S+3JW3Ddyvpdyl44Dq1EZXgq+a3K+3DduztduL74HR8Eib2KjYgLrauYzaiIwSh/PPmtrLgqaWHhLbpajdiqESh+jgnPbnScaorNiMvNqCkRDeye6N7dxXg52y25Gfxr+1Ddyv34DEzEic+5rZgKnblJjcuKzZ4M9PUIXz2MG5rNm4qRDdsIjf8/6N7ehXha+e2oODDdyRqduE64blwEib96XZvaoXwa6Uwbuvh/bVm+PTRw9P"
 }

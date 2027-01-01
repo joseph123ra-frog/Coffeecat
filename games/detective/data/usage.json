@@ -424,6 +424,13 @@
       "title": "옮겨진 책갈피 사건",
       "source": "backup",
       "usd": 0
+    },
+    {
+      "no": 60,
+      "date": "2027-01-03",
+      "title": "옮겨진 물조리개 사건",
+      "source": "ai",
+      "usd": 0
     }
   ],
   "geminiFree": {
@@ -439,9 +446,9 @@
         "output_tokens": 35576
       },
       "2027-01": {
-        "calls": 3,
-        "input_tokens": 1032,
-        "output_tokens": 1134
+        "calls": 6,
+        "input_tokens": 2389,
+        "output_tokens": 2337
       }
     }
   }
